@@ -1,382 +1,126 @@
 [
 {
-        "nameUA": "Базилінський Денис",
-        "nameEN": "Bazylinskyi Denys",
+        "nameUA": "Овод Антоніна Сергіївна",
+        "nameEN": "Ovod Antonina",
         "placeUA": 1,
         "placeEN": "1st",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Нестеренко Аліса",
-        "nameEN": "Nesterenko Alisa",
+        "nameUA": "Рашин Владислав Вікторович",
+        "nameEN": "Rashyn Vladyslav",
         "placeUA": 1,
         "placeEN": "1st",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Степанов Ілля",
-        "nameEN": "Stepanov Illia",
+        "nameUA": "Лободюк Наталія Вікторівна",
+        "nameEN": "Lobodiuk Nataliia",
         "placeUA": 1,
         "placeEN": "1st",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Фамілярська Ірина",
-        "nameEN": "Familiarska Iryna",
+        "nameUA": "Макаренко Володимир Володимирович",
+        "nameEN": "Makarenko Volodymyr",
         "placeUA": 1,
         "placeEN": "1st",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Швайчук Анастасія",
-        "nameEN": "Shvaichuk Anastasiia",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Якимишин Ілона",
-        "nameEN": "Yakymyshyn Ilona",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Непійко Олександр",
-        "nameEN": "Nepiiko Oleksandr",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Олійник Яна",
-        "nameEN": "Oliinyk Yana",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Сікільчук Каріна",
-        "nameEN": "Sikilchuk Karina",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Фільчаков Олексій",
-        "nameEN": "Filchakov Oleksii",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Чернятов Артем",
-        "nameEN": "Cherniatov Artem",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Шестерікова Владислава",
-        "nameEN": "Shesterikova Vladyslava",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Білаш Софія",
-        "nameEN": "Bilash Sofiia",
+        "nameUA": "Бездітна Марія Іванівна",
+        "nameEN": "Bezditna Mariia",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Бадалян Артур",
-        "nameEN": "Badalian Artur",
+        "nameUA": "Кремповська Регіна В'ячеславівна",
+        "nameEN": "Krempovska Rehina",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Каленик Аріадна",
-        "nameEN": "Kalenyk Ariadna",
+        "nameUA": "Мукаїда Олександр Вікторович ",
+        "nameEN": "Mukaida Oleksandr",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Лимаренко Валерія",
-        "nameEN": "Lymarenko Valeriia",
+        "nameUA": "Новотарський Іван Вікторович",
+        "nameEN": "Novotarskyi Ivan",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Волкова Христина",
-        "nameEN": "Volkova Khrystyna",
+        "nameUA": "Однорал Олександра Володимирівна",
+        "nameEN": "Odnoral Oleksandra",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Мачоган Лев",
-        "nameEN": "Machohan Lev",
+        "nameUA": "Сацюк Ірина Андріївна",
+        "nameEN": "Satsiuk Iryna",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Орлова Ольга",
-        "nameEN": "Orlova Olha",
+        "nameUA": "Тимошенко Валентин Юрійович",
+        "nameEN": "Tymoshenko Valentyn",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Павлюк Микита",
-        "nameEN": "Pavliuk Mykyta",
+        "nameUA": "Ведькало Ренат Олексійович",
+        "nameEN": "Vedkalo Renat",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Серветник Поліна",
-        "nameEN": "Servetnyk Polina",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Горбачевська Поліна",
-        "nameEN": "Horbachevska Polina",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Скумін Ольга",
-        "nameEN": "Skumin Olha",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Соколовський Тадей",
-        "nameEN": "Sokolovskyi Tadei",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Давиденко Дарія",
-        "nameEN": "Davydenko Dariia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Дубінська Світлана",
-        "nameEN": "Dubinska Svitlana",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Миронюк Олександр",
-        "nameEN": "Myroniuk Oleksandr",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Пілявіз Вадим",
-        "nameEN": "Piliaviz Vadym",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Ревенко Вікторія",
-        "nameEN": "Revenko Viktoriia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Сердюк Богдан",
-        "nameEN": "Serdiuk Bohdan",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Стожок Назар",
-        "nameEN": "Stozhok Nazar",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Шатохін Олексій",
-        "nameEN": "Shatokhin Oleksii",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Алієв Ігор",
-        "nameEN": "Aliiev Ihor",
+        "nameUA": "Буга Микита Сергійович",
+        "nameEN": "Buha Mykyta",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Бовкунний Андрій",
-        "nameEN": "Bovkunnyi Andrii",
+        "nameUA": "Бурдейна Луїза Олександрівна ",
+        "nameEN": "Burdeina Luiza",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Головатчук Андрій",
-        "nameEN": "Holovatchuk Andrii",
+        "nameUA": "Костенко Ангеліна Вікторівна ",
+        "nameEN": "Kostenko Anhelina",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Вдовенко Ксенія",
-        "nameEN": "Vdovenko Kseniia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Дудкін Дмитро",
-        "nameEN": "Dudkin Dmytro",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Іваник Дарина",
-        "nameEN": "Ivanyk Daryna",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Желтякова Єлизавета",
-        "nameEN": "Zheltiakova Yelyzaveta",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Карпенко Єва",
-        "nameEN": "Karpenko Yeva",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Кушнірук Злата",
-        "nameEN": "Kushniruk Zlata",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Макаренко Аріна",
-        "nameEN": "Makarenko Arina",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Орєхов Руслан",
-        "nameEN": "Oriekhov Ruslan",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Камишан Марина",
-        "nameEN": "Kamyshan Maryna",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Ковальчук Максим",
-        "nameEN": "Kovalchuk Maksym",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Кузнецова Ксенія",
-        "nameEN": "Kuznetsova Kseniia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Крижанівська Єва",
-        "nameEN": "Kryzhanivska Yeva",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Курінна Юлія",
+        "nameUA": "Курінна Юлія Михайлівна",
         "nameEN": "Kurinna Yuliia",
         "placeUA": 3,
         "placeEN": "3rd",
@@ -384,295 +128,415 @@
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Кушнірук Дмитро",
-        "nameEN": "Kushniruk Dmytro",
+        "nameUA": "Ліщинський Артем Сергійович",
+        "nameEN": "Lishchynskyi Artem",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Левенець Владислава",
-        "nameEN": "Levenets Vladyslava",
+        "nameUA": "Побіяха Софія Олегівна",
+        "nameEN": "Pobiiakha Sofiia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Миронець Ігор",
-        "nameEN": "Myronets Ihor",
+        "nameUA": "Прокопенко Олексій Миколайович",
+        "nameEN": "Prokopenko Oleksii",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Овчарова Марія",
-        "nameEN": "Ovcharova Mariia",
+        "nameUA": "Сарафінчан Софія Славівна",
+        "nameEN": "Sarafinchan Sofiia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Потапенко Карина",
-        "nameEN": "Potapenko Karyna",
+        "nameUA": "Сергієнко Олександр Олександрович",
+        "nameEN": "Serhiienko Oleksandr",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Прушинський Денис",
-        "nameEN": "Prushynskyi Denys",
+        "nameUA": "Станіславенко Олександр Григорович",
+        "nameEN": "Stanislavenko Oleksandr",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Ребрій Олександр",
-        "nameEN": "Rebrii Oleksandr",
+        "nameUA": "Фрейберг Вікторія Андріївна",
+        "nameEN": "Freiberh Viktoriia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Скакодуб Дмитро",
-        "nameEN": "Skakodub Dmytro",
+        "nameUA": "Лисянський Віктор Степанович",
+        "nameEN": "Lysianskyi Viktor",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Сливка Маквсим",
-        "nameEN": "Slyvka Makvsym",
+        "nameUA": "Скакун Ігор Олександрович",
+        "nameEN": "Skakun Ihor",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Спориш Марина",
-        "nameEN": "Sporysh Maryna",
+        "nameUA": "Якименко Євген Олександрович",
+        "nameEN": "Yakymenko Yevhen",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Тимко Сергій",
-        "nameEN": "Tymko Serhii",
+        "nameUA": "Черниш Владислав Олександрович",
+        "nameEN": "Chernysh Vladyslav",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Ткаченко Олександр",
-        "nameEN": "Tkachenko Oleksandr",
+        "nameUA": "Чхайло Богдан Миколайович",
+        "nameEN": "Chkhailo Bohdan",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Хованец Анна",
-        "nameEN": "Khovanets Anna",
+        "nameUA": "Писко Анна Ярославівна",
+        "nameEN": "Pysko Anna",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Луцюк Богдан Едуардович",
+        "nameEN": "Lutsiuk Bohdan",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Кучерявенко Єва Андріївна",
+        "nameEN": "Kucheriavenko Yeva",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Білогай Роман Юрійович ",
+        "nameEN": "Bilohai Roman",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Худолій Вікторія",
-        "nameEN": "Khudolii Viktoriia",
+        "nameUA": "Зміївська Вікторія Вікторівна",
+        "nameEN": "Zmiivska Viktoriia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Яковлєва Юлія",
-        "nameEN": "Yakovlieva Yuliia",
+        "nameUA": "Кравченко Олександра Віталіївна",
+        "nameEN": "Kravchenko Oleksandra",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Шакалець Анна-Вікторія Романівна",
+        "nameEN": "Shakalets Anna-Viktoriia",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Шаля Поліна Андріївна",
+        "nameEN": "Shalia Polina",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Базилінський Денис Володимирович",
+        "nameEN": "Bazylinskyi Denys",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Демчук Кіра Сергіївна",
+        "nameEN": "Demchuk Kira",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Матюха Марія Олександрівна",
+        "nameEN": "Matiukha Mariia",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Мачоган Лев Станіславович",
+        "nameEN": "Machohan Lev",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Нестеренко Максим Олександрович",
+        "nameEN": "Nesterenko Maksym",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Бездрабко Софія",
+        "nameEN": "Bezdrabko Sofiia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
-        "nameUA": "Антошко Ольга",
-        "nameEN": "Antoshko Olha",
+        "nameUA": "Герасименко Меліса",
+        "nameEN": "Herasymenko Melisa",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Денікевич Дарина Ігорівна",
+        "nameEN": "Denikevych Daryna",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Домущей Ада Ігорівна",
+        "nameEN": "Domushchei Ada",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Домущей Ада Ігорівна",
+        "nameEN": "Domushchei Ada",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Дуднік Марина Вікторівна",
+        "nameEN": "Dudnik Maryna",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Квасниця Вікторія Андріївна",
+        "nameEN": "Kvasnytsia Viktoriia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Кривонос Анна",
+        "nameEN": "Kryvonos Anna",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Куруц Вероніка Олегівна",
+        "nameEN": "Kuruts Veronika",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Кухар Марія Василівна",
+        "nameEN": "Kukhar Mariia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Левицька Ніка Олексіївна",
+        "nameEN": "Levytska Nika",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Макаренко Аріна Андріївна",
+        "nameEN": "Makarenko Arina",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Матюха Марія Олександрівна",
+        "nameEN": "Matiukha Mariia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Матющенко Олександр ",
+        "nameEN": "Matiushchenko Oleksandr",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Мачоган Лев Станіславович",
+        "nameEN": "Machohan Lev",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
+        "nameUA": "Вайновська Валерія Олегівна",
+        "nameEN": "Vainovska Valeriia",
         "placeUA": 1,
         "placeEN": "1st",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Анпілова Аріна",
-        "nameEN": "Anpilova Arina",
+        "nameUA": "Долгих Анна Михайлівна",
+        "nameEN": "Dolhykh Anna",
         "placeUA": 1,
         "placeEN": "1st",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Плотнікова Єлизавета",
-        "nameEN": "Plotnikova Yelyzaveta",
+        "nameUA": "Каштуєва Влада Віталіївна",
+        "nameEN": "Kashtuieva Vlada",
         "placeUA": 1,
         "placeEN": "1st",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Скрипка Олександр",
-        "nameEN": "Skrypka Oleksandr",
+        "nameUA": "Кривенко Анна Артемівна",
+        "nameEN": "Kryvenko Anna",
         "placeUA": 1,
         "placeEN": "1st",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Будніцька Віталія",
-        "nameEN": "Budnitska Vitaliia",
+        "nameUA": "Сафронова Вікторія Вячеславівна",
+        "nameEN": "Safronova Viktoriia",
         "placeUA": 1,
         "placeEN": "1st",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Гонгало Христина",
-        "nameEN": "Honhalo Khrystyna",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Дяченко Анастасія",
-        "nameEN": "Diachenko Anastasiia",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Лумі Дарія",
-        "nameEN": "Lumi Dariia",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Солом'яна Анастасія",
-        "nameEN": "Solomiana Anastasiia",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Рудень Анна",
-        "nameEN": "Ruden Anna",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Байдак Анжела",
-        "nameEN": "Baidak Anzhela",
+        "nameUA": "Будяк Євгенія Анатоліївна",
+        "nameEN": "Budiak Yevheniia",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Басов Артем",
-        "nameEN": "Basov Artem",
+        "nameUA": "Волошин Назар",
+        "nameEN": "Voloshyn Nazar",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Боєчко Едуард",
-        "nameEN": "Boiechko Eduard",
+        "nameUA": "Гончаренко Маргарита Вікторівна",
+        "nameEN": "Honcharenko Marharyta",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Гавренко Ігор",
-        "nameEN": "Havrenko Ihor",
+        "nameUA": "Рага Ангеліна",
+        "nameEN": "Raha Anhelina",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Заводіна Марина",
-        "nameEN": "Zavodina Maryna",
+        "nameUA": "Руденко Марія Іванівна",
+        "nameEN": "Rudenko Mariia",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Михайленко Поліна",
-        "nameEN": "Mykhailenko Polina",
+        "nameUA": "Шенькарук Майя",
+        "nameEN": "Shenkaruk Maiia",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Мохнюк Анна",
-        "nameEN": "Mokhniuk Anna",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Гаркуша Софія",
-        "nameEN": "Harkusha Sofiia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Рабоча Анастасія",
-        "nameEN": "Rabocha Anastasiia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Сазонова Владислава",
-        "nameEN": "Sazonova Vladyslava",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Федорова Олександра",
-        "nameEN": "Fedorova Oleksandra",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Шнайдер Анна",
+        "nameUA": "Шнайдер Анна Віталіївна",
         "nameEN": "Shnaider Anna",
         "placeUA": 2,
         "placeEN": "2nd",
@@ -680,199 +544,55 @@
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Журавльова Олександра",
-        "nameEN": "Zhuravlova Oleksandra",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Климович Анастасія",
-        "nameEN": "Klymovych Anastasiia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Кравчук Ростислав",
-        "nameEN": "Kravchuk Rostyslav",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Ольховська Владислава",
-        "nameEN": "Olkhovska Vladyslava",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Подбєрьозко Павло",
-        "nameEN": "Podbierozko Pavlo",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Прокопчук Ольга",
-        "nameEN": "Prokopchuk Olha",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Швець Єлизавета",
-        "nameEN": "Shvets Yelyzaveta",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Шевченко Дар`я",
-        "nameEN": "Shevchenko Dar`ia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Школа Юлія",
-        "nameEN": "Shkola Yuliia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Алконова Діана",
-        "nameEN": "Alkonova Diana",
+        "nameUA": "Бебич Назар",
+        "nameEN": "Bebych Nazar",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Баглик Марія",
-        "nameEN": "Bahlyk Mariia",
+        "nameUA": "Белінський Єгор",
+        "nameEN": "Belinskyi Yehor",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Бойнік Дар'я",
-        "nameEN": "Boinik Daria",
+        "nameUA": "Бурбела Божена Сергіївна",
+        "nameEN": "Burbela Bozhena",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Герман Ілля",
-        "nameEN": "Herman Illia",
+        "nameUA": "Кривенко Анна Артемівна",
+        "nameEN": "Kryvenko Anna",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Грибовський Дмитро",
-        "nameEN": "Hrybovskyi Dmytro",
+        "nameUA": "Кривой Ярослава Олександрівна",
+        "nameEN": "Kryvoi Yaroslava",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Бабій Вероніка",
-        "nameEN": "Babii Veronika",
+        "nameUA": "Мороз Андрій Сергійович",
+        "nameEN": "Moroz Andrii",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Бондаренко Вікторія",
-        "nameEN": "Bondarenko Viktoriia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Бурдейна Анна",
-        "nameEN": "Burdeina Anna",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Вайновська Валерія",
-        "nameEN": "Vainovska Valeriia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Дземчик Роман",
-        "nameEN": "Dzemchyk Roman",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Воробей Анна",
-        "nameEN": "Vorobei Anna",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Жеплінський Іван",
-        "nameEN": "Zheplinskyi Ivan",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Капуста Алла",
-        "nameEN": "Kapusta Alla",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Кучерак Юлія",
-        "nameEN": "Kucherak Yuliia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Мазур Софія",
-        "nameEN": "Mazur Sofiia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
-    },
-{
-        "nameUA": "Мягченко Світлана",
+        "nameUA": "Мягченко Світлана Сергіївна",
         "nameEN": "Miahchenko Svitlana",
         "placeUA": 3,
         "placeEN": "3rd",
@@ -880,23 +600,39 @@
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Павленко Таїсія",
-        "nameEN": "Pavlenko Taisiia",
+        "nameUA": "Нагорна Владислава Олександрівна",
+        "nameEN": "Nahorna Vladyslava",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Пукальчук Соломія",
-        "nameEN": "Pukalchuk Solomiia",
+        "nameUA": "Нєлюдімова Олександра Євгенівна",
+        "nameEN": "Nieliudimova Oleksandra",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Руденко Катерина",
+        "nameUA": "Петращук Христина Василівна",
+        "nameEN": "Petrashchuk Khrystyna",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Пінскер Софія Іллівна",
+        "nameEN": "Pinsker Sofiia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Руденко Катерина Іванівна",
         "nameEN": "Rudenko Kateryna",
         "placeUA": 3,
         "placeEN": "3rd",
@@ -904,55 +640,159 @@
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Руденко Марія",
-        "nameEN": "Rudenko Mariia",
+        "nameUA": "Скворцова Надія Євгеніївна",
+        "nameEN": "Skvortsova Nadiia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Карабуля Аріадна",
-        "nameEN": "Karabulia Ariadna",
+        "nameUA": "Ткач Марія",
+        "nameEN": "Tkach Mariia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Фролова Діана",
-        "nameEN": "Frolova Diana",
+        "nameUA": "Ференчук Ірина",
+        "nameEN": "Ferenchuk Iryna",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Ковальчук Олександр",
-        "nameEN": "Kovalchuk Oleksandr",
+        "nameUA": "Худенко Аріна Сергіївна",
+        "nameEN": "Khudenko Arina",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Кодолов Ярослав",
-        "nameEN": "Kodolov Yaroslav",
+        "nameUA": "Ярош Вікторія Володимирівна",
+        "nameEN": "Yarosh Viktoriia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Колодєєва Ольга",
-        "nameEN": "Kolodieieva Olha",
+        "nameUA": "Гаркуша Софія Олександрівна",
+        "nameEN": "Harkusha Sofiia",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Грищенко Ірина Ігорівна",
+        "nameEN": "Hryshchenko Iryna",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Мартиненко Єлизавета Максимівна",
+        "nameEN": "Martynenko Yelyzaveta",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Гоцуц Ярослав Тимурович",
+        "nameEN": "Hotsuts Yaroslav",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Гриценко Максим Сергійович",
+        "nameEN": "Hrytsenko Maksym",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Гродська Евеліна Віталіївна ",
+        "nameEN": "Hrodska Evelina",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Кочегарова Марія Олексіївна",
+        "nameEN": "Kocheharova Mariia",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Ольховська Владислава Сергіївна",
+        "nameEN": "Olkhovska Vladyslava",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Борей Валерія Андріївна",
+        "nameEN": "Borei Valeriia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Кулібаніч Дарія",
+        "nameUA": "Галепа Лілія Анатоліївна",
+        "nameEN": "Halepa Liliia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Дробанич Аліса Михайлівна",
+        "nameEN": "Drobanych Alisa",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Кочегарова Марія Олексіївна ",
+        "nameEN": "Kocheharova Mariia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Кравчук Ростислав Володимирович",
+        "nameEN": "Kravchuk Rostyslav",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Кремерова Маргарита Андріївна",
+        "nameEN": "Kremerova Marharyta",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Кулібаніч Дарія Олександрівна ",
         "nameEN": "Kulibanich Dariia",
         "placeUA": 3,
         "placeEN": "3rd",
@@ -960,55 +800,223 @@
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Лагутенко Вероніка",
-        "nameEN": "Lahutenko Veronika",
+        "nameUA": "Нанакіна Світлана Сергіївна",
+        "nameEN": "Nanakina Svitlana",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Манько Олег",
-        "nameEN": "Manko Oleh",
+        "nameUA": "Пилипено Назар ",
+        "nameEN": "Pylypeno Nazar",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Маслюченко Петро",
-        "nameEN": "Masliuchenko Petro",
+        "nameUA": "Стрибулевич Мирослава Юріївна",
+        "nameEN": "Strybulevych Myroslava",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Мироненко Костянтин",
-        "nameEN": "Myronenko Kostiantyn",
+        "nameUA": "Кравченко Анна Сергіївна",
+        "nameEN": "Kravchenko Anna",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Масенко Богдана Володимирівна",
+        "nameEN": "Masenko Bohdana",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Сацюк Ірина Андріївна",
+        "nameEN": "Satsiuk Iryna",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Анпілова Аріна Тарасівна ",
+        "nameEN": "Anpilova Arina",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Балтакова Анна Валеріївна",
+        "nameEN": "Baltakova Anna",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Гладка Неля Сергіївна",
+        "nameEN": "Hladka Nelia",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Городецька Софія Віталіївна",
+        "nameEN": "Horodetska Sofiia",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Дземчик Роман Миколайович",
+        "nameEN": "Dzemchyk Roman",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Кравченко Владислав Олександрович",
+        "nameEN": "Kravchenko Vladyslav",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Лумі Дарія Ігорівна",
+        "nameEN": "Lumi Dariia",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Полоз Вікторія Сергіївна",
+        "nameEN": "Poloz Viktoriia",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Примачук Аліна Сергіївна ",
+        "nameEN": "Prymachuk Alina",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Резнік Микола Михайлович",
+        "nameEN": "Reznik Mykola",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Калашник Олександр Вікторович",
+        "nameEN": "Kalashnyk Oleksandr",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Андреєва Владислава Вікторівна",
+        "nameEN": "Andreieva Vladyslava",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Михайленко Владислав",
-        "nameEN": "Mykhailenko Vladyslav",
+        "nameUA": "Антонюк Евеліна Вадимівна ",
+        "nameEN": "Antoniuk Evelina",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Мірошниченко Станіслав",
-        "nameEN": "Miroshnychenko Stanislav",
+        "nameUA": "Багрій Марія Олександрівна",
+        "nameEN": "Bahrii Mariia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Осадчий Максим",
+        "nameUA": "Герман Ілля Романович",
+        "nameEN": "Herman Illia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Заводіна Марина Юріївна",
+        "nameEN": "Zavodina Maryna",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Ковальчук Вероніка Олександрівна",
+        "nameEN": "Kovalchuk Veronika",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Крупніченко Каміла Олегівна",
+        "nameEN": "Krupnichenko Kamila",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Лавренова Анастасія Дмитрівна",
+        "nameEN": "Lavrenova Anastasiia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Лар'яновська Євгенія Владиславівна",
+        "nameEN": "Larianovska Yevheniia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Лемішко Ніка Костянтинівна",
+        "nameEN": "Lemishko Nika",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
+        "nominationEN": "Computer graphics: Raster graphics"
+    },
+{
+        "nameUA": "Осадчий Максим Вікторович",
         "nameEN": "Osadchyi Maksym",
         "placeUA": 3,
         "placeEN": "3rd",
@@ -1016,7 +1024,7 @@
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Павленко Карина",
+        "nameUA": "Павленко Карина Денисівна",
         "nameEN": "Pavlenko Karyna",
         "placeUA": 3,
         "placeEN": "3rd",
@@ -1024,999 +1032,527 @@
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Печерських Вадим",
-        "nameEN": "Pecherskykh Vadym",
+        "nameUA": "Подорожко Лілія Юріївна",
+        "nameEN": "Podorozhko Liliia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Поволяшко Кирило",
-        "nameEN": "Povoliashko Kyrylo",
+        "nameUA": "Стеценко Юлія Іванівна",
+        "nameEN": "Stetsenko Yuliia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Поліщук Каріна",
-        "nameEN": "Polishchuk Karina",
+        "nameUA": "Бровко Денис Олександрович",
+        "nameEN": "Brovko Denys",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Полоз Вікторія",
-        "nameEN": "Poloz Viktoriia",
+        "nameUA": "Кидик Катерина Валентинівна",
+        "nameEN": "Kydyk Kateryna",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Ситник Таїсія",
-        "nameEN": "Sytnyk Taisiia",
+        "nameUA": "Островський Вадим Олексійович",
+        "nameEN": "Ostrovskyi Vadym",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Фоміна Єва",
-        "nameEN": "Fomina Yeva",
+        "nameUA": "Ольштинський Олексій Павлович",
+        "nameEN": "Olshtynskyi Oleksii",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Храпко Ярослав",
-        "nameEN": "Khrapko Yaroslav",
+        "nameUA": "Манько Олег Сергійович",
+        "nameEN": "Manko Oleh",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Щербініна Діана",
-        "nameEN": "Shcherbinina Diana",
+        "nameUA": "Ткаченко Олександр Миколайович",
+        "nameEN": "Tkachenko Oleksandr",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Растрова графіка",
         "nominationEN": "Computer graphics: Raster graphics"
     },
 {
-        "nameUA": "Мерзлікіна Анастасія",
-        "nameEN": "Merzlikina Anastasiia",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Попова Анна",
-        "nameEN": "Popova Anna",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Бабічев Олександр",
-        "nameEN": "Babichev Oleksandr",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Пригара Єлизавета",
-        "nameEN": "Pryhara Yelyzaveta",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Таран Роман",
-        "nameEN": "Taran Roman",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Ващук Тетяна",
-        "nameEN": "Vashchuk Tetiana",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Петренко Андрій",
-        "nameEN": "Petrenko Andrii",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Строчай Ярослав",
-        "nameEN": "Strochai Yaroslav",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Троцька Анастасія",
-        "nameEN": "Trotska Anastasiia",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Боковець Катерина",
-        "nameEN": "Bokovets Kateryna",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Івлєва Ксенія",
-        "nameEN": "Ivlieva Kseniia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Кіраш Давид",
-        "nameEN": "Kirash Davyd",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Кравцова Віра",
-        "nameEN": "Kravtsova Vira",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Владичук Вікторія",
-        "nameEN": "Vladychuk Viktoriia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Матвієнко Софія",
-        "nameEN": "Matviienko Sofiia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Вуткі Марія",
-        "nameEN": "Vutki Mariia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Галайчук Андрій",
-        "nameEN": "Halaichuk Andrii",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Пешко Анна",
-        "nameEN": "Peshko Anna",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Гонтаренко Данііл",
-        "nameEN": "Hontarenko Daniil",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Слабоуз Владислав",
-        "nameEN": "Slabouz Vladyslav",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Татарченко Єгор",
-        "nameEN": "Tatarchenko Yehor",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Циганенко Анастасія",
-        "nameEN": "Tsyhanenko Anastasiia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Дідківський Олександр",
-        "nameEN": "Didkivskyi Oleksandr",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Козаченко Марія",
-        "nameEN": "Kozachenko Mariia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Колесник Юрій",
-        "nameEN": "Kolesnyk Yurii",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Крижанівська Анна",
-        "nameEN": "Kryzhanivska Anna",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Матвійчук Ірина",
-        "nameEN": "Matviichuk Iryna",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Погорілий Едуард",
-        "nameEN": "Pohorilyi Eduard",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Шиндирук Вікторія",
-        "nameEN": "Shyndyruk Viktoriia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Баранова Дар'я",
-        "nameEN": "Baranova Daria",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Бережна Даріна",
-        "nameEN": "Berezhna Darina",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Бондарєва Яна",
-        "nameEN": "Bondarieva Yana",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Бульбак Богдана",
-        "nameEN": "Bulbak Bohdana",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Галіщук Олександр",
-        "nameEN": "Halishchuk Oleksandr",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Герус Роман",
-        "nameEN": "Herus Roman",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Гірний Богдан",
-        "nameEN": "Hirnyi Bohdan",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Гранкіна Олександра",
-        "nameEN": "Hrankina Oleksandra",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Демченко Вікторія",
-        "nameEN": "Demchenko Viktoriia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Дзеніс Єлизавета",
-        "nameEN": "Dzenis Yelyzaveta",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Гордіюк Маргарита",
-        "nameEN": "Hordiiuk Marharyta",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Данчук Олексій",
-        "nameEN": "Danchuk Oleksii",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Лар'яновська Євгенія",
-        "nameEN": "Larianovska Yevheniia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Михалюк Володимир",
-        "nameEN": "Mykhaliuk Volodymyr",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Нишпал Владислав",
-        "nameEN": "Nyshpal Vladyslav",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
-        "nominationEN": "Computer graphics: Vector graphics"
-    },
-{
-        "nameUA": "Ковалець Марія",
+        "nameUA": "Ковалець Марія Миколаївна",
         "nameEN": "Kovalets Mariia",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Колесник Юрій Миколайович",
+        "nameEN": "Kolesnyk Yurii",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Шиндирук Вікторія Дмитрівна",
+        "nameEN": "Shyndyruk Viktoriia",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Фільчаков Олексій Андрійович",
+        "nameEN": "Filchakov Oleksii",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Андрієнко Анна Володимирівна",
+        "nameEN": "Andriienko Anna",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Булавіна Надія Олександрівна",
+        "nameEN": "Bulavina Nadiia",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Ващук Тетяна Іванівна",
+        "nameEN": "Vashchuk Tetiana",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Вовнянко Дар'я Віталіївна",
+        "nameEN": "Vovnianko Daria",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Клубук Христина Леонідівна",
+        "nameEN": "Klubuk Khrystyna",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Нізелюк Надія Леонідівна",
+        "nameEN": "Nizeliuk Nadiia",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Нікітюк Аліна Андріївна",
+        "nameEN": "Nikitiuk Alina",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Писко Ярина Олегівна",
+        "nameEN": "Pysko Yaryna",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Грицай Сергій Олексійович",
+        "nameEN": "Hrytsai Serhii",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Савченко Вероніка Юріївна",
+        "nameEN": "Savchenko Veronika",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Овчаренко Максим Сергійович",
+        "nameEN": "Ovcharenko Maksym",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Бабенко Софія Павлівна",
+        "nameEN": "Babenko Sofiia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Векторна графіка",
         "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Мозглякова Вероніка",
-        "nameEN": "Mozghliakova Veronika",
+        "nameUA": "Балик Ярослав Володимирович",
+        "nameEN": "Balyk Yaroslav",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Векторна графіка",
         "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Ніколаєва Анастасія",
-        "nameEN": "Nikolaieva Anastasiia",
+        "nameUA": "Бурлаченко Аліна Віталіївна",
+        "nameEN": "Burlachenko Alina",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Векторна графіка",
         "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Остапчук Максим",
-        "nameEN": "Ostapchuk Maksym",
+        "nameUA": "Владичук Вікторія Русланівна",
+        "nameEN": "Vladychuk Viktoriia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Векторна графіка",
         "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Пономаренко Олена",
-        "nameEN": "Ponomarenko Olena",
+        "nameUA": "Галдобіна Катерина Олександрівна",
+        "nameEN": "Haldobina Kateryna",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Векторна графіка",
         "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Потоцкій Максим",
-        "nameEN": "Pototskii Maksym",
+        "nameUA": "Деревянко Єва Євгенівна",
+        "nameEN": "Derevianko Yeva",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Векторна графіка",
         "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Єпанчин Роман",
-        "nameEN": "Yepanchyn Roman",
+        "nameUA": "Єрмолаєва Ольга Сергіївна ",
+        "nameEN": "Yermolaieva Olha",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Коваленко Олександра Вікторівна",
+        "nameEN": "Kovalenko Oleksandra",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Козаченко Марія Петрівна",
+        "nameEN": "Kozachenko Mariia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Коркішко Софія Миколаївна",
+        "nameEN": "Korkishko Sofiia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Павлюк Юлія Анатоліївна",
+        "nameEN": "Pavliuk Yuliia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Полюхович Артем Миколайович",
+        "nameEN": "Poliukhovych Artem",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Ткачук Микола Станіславович",
+        "nameEN": "Tkachuk Mykola",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Черкасов Данііл Романович",
+        "nameEN": "Cherkasov Daniil",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Щиглевська Домініка Павлівна",
+        "nameEN": "Shchyhlevska Dominika",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Риженьких Денис Євгенович",
+        "nameEN": "Ryzhenkykh Denys",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Середа Ярослав Олександрович",
+        "nameEN": "Sereda Yaroslav",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Венгеровський Ярослав Сергійович",
+        "nameEN": "Venherovskyi Yaroslav",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Кравченко Ольга Сергіївна",
+        "nameEN": "Kravchenko Olha",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Проноза Ігор Анатолійович",
+        "nameEN": "Pronoza Ihor",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Луговенко Анастасія Павлівна",
+        "nameEN": "Luhovenko Anastasiia",
         "placeUA": 1,
         "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Палько Андрій",
-        "nameEN": "Palko Andrii",
+        "nameUA": "Тимків Анна Андріївна ",
+        "nameEN": "Tymkiv Anna",
         "placeUA": 1,
         "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Сербак Василь",
-        "nameEN": "Serbak Vasyl",
+        "nameUA": "Будніцька Віталія Сергіївна",
+        "nameEN": "Budnitska Vitaliia",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Ганночка Ангеліна Павлівна",
+        "nameEN": "Hannochka Anhelina",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Сокіл Ніка Євгеніївна",
+        "nameEN": "Sokil Nika",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Гонтаренко Данііл Володимирович",
+        "nameEN": "Hontarenko Daniil",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Наконечний Сергій Іванович",
+        "nameEN": "Nakonechnyi Serhii",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Салига Назарій Васильович",
+        "nameEN": "Salyha Nazarii",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Топичканов Вадим Вікторович ",
+        "nameEN": "Topychkanov Vadym",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
+    },
+{
+        "nameUA": "Мичко Аліна Віталіївна",
+        "nameEN": "Mychko Alina",
         "placeUA": 1,
         "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Коротаєва Софія",
-        "nameEN": "Korotaieva Sofiia",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Майковський Іван",
-        "nameEN": "Maikovskyi Ivan",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Пашко Євгеній",
-        "nameEN": "Pashko Yevhenii",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Вансович Анна",
-        "nameEN": "Vansovych Anna",
+        "nameUA": "Боса Софія Михайлівна",
+        "nameEN": "Bosa Sofiia",
         "placeUA": 2,
         "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Данчук Кирило",
-        "nameEN": "Danchuk Kyrylo",
+        "nameUA": "Паталаха Владислав Сергійович",
+        "nameEN": "Patalakha Vladyslav",
         "placeUA": 2,
         "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Демінтієнко Анастасія",
-        "nameEN": "Demintiienko Anastasiia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Драновський Артемій",
-        "nameEN": "Dranovskyi Artemii",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Замковий Давід",
-        "nameEN": "Zamkovyi David",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Іванців Маркіян",
-        "nameEN": "Ivantsiv Markiian",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Лозян Олександр",
-        "nameEN": "Lozian Oleksandr",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Пастернак Назар",
-        "nameEN": "Pasternak Nazar",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Ступак Микита",
-        "nameEN": "Stupak Mykyta",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Толстяков Мирослав",
-        "nameEN": "Tolstiakov Myroslav",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Шаповал Роман",
-        "nameEN": "Shapoval Roman",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Климчук Сергій",
-        "nameEN": "Klymchuk Serhii",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Коваленко Наталія",
-        "nameEN": "Kovalenko Nataliia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Пошивай Ярослав",
-        "nameEN": "Poshyvai Yaroslav",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Савчук Ольга",
-        "nameEN": "Savchuk Olha",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Сарафінчан Софія",
-        "nameEN": "Sarafinchan Sofiia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Щербатюк Артем",
-        "nameEN": "Shcherbatiuk Artem",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Гате Мілена",
-        "nameEN": "Ghate Milena",
+        "nameUA": "Кожак Анастасія Іванівна",
+        "nameEN": "Kozhak Anastasiia",
         "placeUA": 3,
         "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Гриценко Вікторія",
-        "nameEN": "Hrytsenko Viktoriia",
+        "nameUA": "Пасько Дарина Олександрівна",
+        "nameEN": "Pasko Daryna",
         "placeUA": 3,
         "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Жупецький Михайло",
-        "nameEN": "Zhupetskyi Mykhailo",
+        "nameUA": "Красін Тимофій Андрійович",
+        "nameEN": "Krasin Tymofii",
         "placeUA": 3,
         "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
+        "nominationUA": "Комп'ютерна графіка: Векторна графіка",
+        "nominationEN": "Computer graphics: Vector graphics"
     },
 {
-        "nameUA": "Іжик Лілія",
-        "nameEN": "Izhyk Liliia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Коцко Олександр",
-        "nameEN": "Kotsko Oleksandr",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Осикіна Кира",
-        "nameEN": "Osykina Kyra",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Попик Анна-Анастасія",
-        "nameEN": "Popyk Anna-Anastasiia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Срочинська Анна Марія",
-        "nameEN": "Srochynska Anna",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Тимофєєв Іван",
-        "nameEN": "Tymofieiev Ivan",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Федорова Вікторія",
-        "nameEN": "Fedorova Viktoriia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Цицера Марія",
-        "nameEN": "Tsytsera Mariia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Шкурдода Дарина",
-        "nameEN": "Shkurdoda Daryna",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Маліцький Максим",
-        "nameEN": "Malitskyi Maksym",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Муха Олена",
-        "nameEN": "Mukha Olena",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Синельников Андрій",
-        "nameEN": "Synelnykov Andrii",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Тєлєшова Олександра",
-        "nameEN": "Tielieshova Oleksandra",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Яремчук Володимир",
-        "nameEN": "Yaremchuk Volodymyr",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
-        "nominationEN": "Computer graphics: 3D graphics"
-    },
-{
-        "nameUA": "Пузіков Олександр",
-        "nameEN": "Puzikov Oleksandr",
+        "nameUA": "Коржинський Євгеній Олександрович",
+        "nameEN": "Korzhynskyi Yevhenii",
         "placeUA": 1,
         "placeEN": "1st",
         "nominationUA": "Комп'ютерна анімація",
         "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Талько Ілля",
-        "nameEN": "Talko Illia",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Грек Сніжана",
-        "nameEN": "Hrek Snizhana",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Іванова Вікторія",
-        "nameEN": "Ivanova Viktoriia",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Мартинов Іван",
-        "nameEN": "Martynov Ivan",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Перепелка Кіра",
-        "nameEN": "Perepelka Kira",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Шиман Кирило",
-        "nameEN": "Shyman Kyrylo",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Барахтей Матвій",
-        "nameEN": "Barakhtei Matvii",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Жмуд Віктор",
-        "nameEN": "Zhmud Viktor",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Мамиріна Анастасія",
-        "nameEN": "Mamyrina Anastasiia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Волощук Дарина",
-        "nameEN": "Voloshchuk Daryna",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Давиденко Дар’я",
-        "nameEN": "Davydenko Dar’ia",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Дребеннікова Катерина",
-        "nameEN": "Drebennikova Kateryna",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Козяр Дмитро",
-        "nameEN": "Koziar Dmytro",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Сердюк Віктор",
-        "nameEN": "Serdiuk Viktor",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Сюсюрченко Олег",
-        "nameEN": "Siusiurchenko Oleh",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Терещенко Станіслав",
-        "nameEN": "Tereshchenko Stanislav",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Хоміна Яна",
-        "nameEN": "Khomina Yana",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Бліндовський Владислав",
-        "nameEN": "Blindovskyi Vladyslav",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Бліндовський Святослав",
-        "nameEN": "Blindovskyi Sviatoslav",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Брацило Дмитро",
-        "nameEN": "Bratsylo Dmytro",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Дмитренко Іван",
-        "nameEN": "Dmytrenko Ivan",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Герасименко Меліса",
-        "nameEN": "Herasymenko Melisa",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Дрозд Ірина",
-        "nameEN": "Drozd Iryna",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Дементієнко Анна",
+        "nameUA": "Дементієнко Анна Андріївна",
         "nameEN": "Dementiienko Anna",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Глей Марта Володимирівна",
+        "nameEN": "Hlei Marta",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Костенко Тимофій Михайлович",
+        "nameEN": "Kostenko Tymofii",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Мартинов Іван Романович",
+        "nameEN": "Martynov Ivan",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Близнюк Дмитро Костянтинович",
+        "nameEN": "Blyzniuk Dmytro",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна анімація",
         "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Єгоров Валентин",
-        "nameEN": "Yehorov Valentyn",
+        "nameUA": "Брильовська Кароліна",
+        "nameEN": "Brylovska Karolina",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна анімація",
         "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Куротчин Ілона",
+        "nameUA": "Куротчин Ілона ",
         "nameEN": "Kurotchyn Ilona",
         "placeUA": 3,
         "placeEN": "3rd",
@@ -2024,559 +1560,879 @@
         "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Кушнірук Катерина",
-        "nameEN": "Kushniruk Kateryna",
+        "nameUA": "Москаль Поліна",
+        "nameEN": "Moskal Polina",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна анімація",
         "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Лєсовицький Ігор",
-        "nameEN": "Liesovytskyi Ihor",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Заблодська Ольга",
-        "nameEN": "Zablodska Olha",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Марченко Діана",
-        "nameEN": "Marchenko Diana",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Мороз Вікторія",
-        "nameEN": "Moroz Viktoriia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Козонак Ілля",
-        "nameEN": "Kozonak Illia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Щепак Поліна",
-        "nameEN": "Shchepak Polina",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Кулібаба Марина",
-        "nameEN": "Kulibaba Maryna",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Ложніков Лев",
-        "nameEN": "Lozhnikov Lev",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Максимович Данило",
-        "nameEN": "Maksymovych Danylo",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Моторний Максим",
-        "nameEN": "Motornyi Maksym",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Музика Максим",
-        "nameEN": "Muzyka Maksym",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Мурчик Дмитро",
-        "nameEN": "Murchyk Dmytro",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Мусієнко Олександр",
-        "nameEN": "Musiienko Oleksandr",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Пшеничний Олексій",
-        "nameEN": "Pshenychnyi Oleksii",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Третяк Іван",
-        "nameEN": "Tretiak Ivan",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна анімація",
-        "nominationEN": "Computer animation"
-    },
-{
-        "nameUA": "Кобилянський Олексій",
-        "nameEN": "Kobylianskyi Oleksii",
+        "nameUA": "Прокопенко Софія",
+        "nameEN": "Prokopenko Sofiia",
         "placeUA": 1,
         "placeEN": "1st",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Доля Анастасія",
-        "nameEN": "Dolia Anastasiia",
+        "nameUA": "Сомусєв Ангел Олександрович",
+        "nameEN": "Somusiev Anhel",
         "placeUA": 1,
         "placeEN": "1st",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Мельник Богдан",
-        "nameEN": "Melnyk Bohdan",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Підгайко Сергій",
-        "nameEN": "Pidhaiko Serhii",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Різник Олександр",
-        "nameEN": "Riznyk Oleksandr",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Чорна Єлизавета",
-        "nameEN": "Chorna Yelyzaveta",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Адашевський Нікіта",
-        "nameEN": "Adashevskyi Nikita",
+        "nameUA": "Давидова Надія",
+        "nameEN": "Davydova Nadiia",
         "placeUA": 2,
         "placeEN": "2nd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Анхим Андрій",
-        "nameEN": "Ankhym Andrii",
+        "nameUA": "Максимів Денис Васильович",
+        "nameEN": "Maksymiv Denys",
         "placeUA": 2,
         "placeEN": "2nd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Гадюченко Артем",
+        "nameUA": "Палеха Анна",
+        "nameEN": "Palekha Anna",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Данишенко Владислав Павлович",
+        "nameEN": "Danyshenko Vladyslav",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Тіглий Микита",
+        "nameEN": "Tihlyi Mykyta",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Клюйко Антон Сергійович",
+        "nameEN": "Kliuiko Anton",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Лисаковський Владислав Вікторович",
+        "nameEN": "Lysakovskyi Vladyslav",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Пазинич Валентин Сергійович",
+        "nameEN": "Pazynych Valentyn",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Гремякіна Дарья Сергіївна ",
+        "nameEN": "Hremiakina Daria",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Новосад Дар'я",
+        "nameEN": "Novosad Daria",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Панащук Данило Сергійович",
+        "nameEN": "Panashchuk Danylo",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Гадюченко Артем Ігорович",
         "nameEN": "Hadiuchenko Artem",
         "placeUA": 2,
         "placeEN": "2nd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Щербань Арсеній",
-        "nameEN": "Shcherban Arsenii",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Кирноз Богдан",
-        "nameEN": "Kyrnoz Bohdan",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Книш-Петренко Захарій",
-        "nameEN": "Knysh-Petrenko Zakharii",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Кобрик Олександр",
-        "nameEN": "Kobryk Oleksandr",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Кожушко Руслан",
-        "nameEN": "Kozhushko Ruslan",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Лисенко Дмитро",
-        "nameEN": "Lysenko Dmytro",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Ненька Максим",
-        "nameEN": "Nenka Maksym",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Власюк Дмитро",
-        "nameEN": "Vlasiuk Dmytro",
+        "nameUA": "Вітюк Марія Анатоліївна",
+        "nameEN": "Vitiuk Mariia",
         "placeUA": 3,
         "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Гаряча Вікторія",
-        "nameEN": "Hariacha Viktoriia",
+        "nameUA": "Квятковська Крістіна Русланівна",
+        "nameEN": "Kviatkovska Kristina",
         "placeUA": 3,
         "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Д`ячихін Едуард",
-        "nameEN": "D`iachykhin Eduard",
+        "nameUA": "Кнігніцька Діана Григорівна",
+        "nameEN": "Knihnitska Diana",
         "placeUA": 3,
         "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Бакальчук Вадим",
-        "nameEN": "Bakalchuk Vadym",
+        "nameUA": "Костенко Ангеліна Вікторівна ",
+        "nameEN": "Kostenko Anhelina",
         "placeUA": 3,
         "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Дідківський Артем",
+        "nameUA": "Ляхно Мілана Анатоліївна ",
+        "nameEN": "Liakhno Milana",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Павленко Карина Денисівна",
+        "nameEN": "Pavlenko Karyna",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Павлюк Юлія Анатоліївна",
+        "nameEN": "Pavliuk Yuliia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Пахомова Дарʼя Юріївна",
+        "nameEN": "Pakhomova Daria",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Суліма Юрій Олександрович",
+        "nameEN": "Sulima Yurii",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Щуцький Павло Сергійович",
+        "nameEN": "Shchutskyi Pavlo",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Мехтієва Валерія Євгеніївна",
+        "nameEN": "Mekhtiieva Valeriia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
+    },
+{
+        "nameUA": "Крупіна Єва",
+        "nameEN": "Krupina Yeva",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Вітковський Микола Романович",
+        "nameEN": "Vitkovskyi Mykola",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Гладунський Георгій Русланович",
+        "nameEN": "Hladunskyi Heorhii",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Журба Тарас Васильович",
+        "nameEN": "Zhurba Taras",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Мусатов Артем Сергійович",
+        "nameEN": "Musatov Artem",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Волощук Дарина Олександрівна",
+        "nameEN": "Voloshchuk Daryna",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Геращенко Зоя Олександрівна ",
+        "nameEN": "Herashchenko Zoia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Гречанівський Костянтин Олександрович",
+        "nameEN": "Hrechanivskyi Kostiantyn",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Довгань Владислава Владиславівна ",
+        "nameEN": "Dovhan Vladyslava",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Лозян Олександр Сергійович",
+        "nameEN": "Lozian Oleksandr",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Маринов Михайло Васильович",
+        "nameEN": "Marynov Mykhailo",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Метьолкін Денис Валерійович",
+        "nameEN": "Metolkin Denys",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Приступа Ольга Миколаївна",
+        "nameEN": "Prystupa Olha",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Чорна Єлизавета Миколаївна",
+        "nameEN": "Chorna Yelyzaveta",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Ящук Дмитро Олександрович",
+        "nameEN": "Yashchuk Dmytro",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Павлова Поліна Ігорівна",
+        "nameEN": "Pavlova Polina",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Шкромида Святослав Миколайович",
+        "nameEN": "Shkromyda Sviatoslav",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Ковеня Поліна Василівна",
+        "nameEN": "Kovenia Polina",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Марков Артем Олександрович",
+        "nameEN": "Markov Artem",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Павлова Єлизавета Іванівна",
+        "nameEN": "Pavlova Yelyzaveta",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Шкромида Святослав Миколайович",
+        "nameEN": "Shkromyda Sviatoslav",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Давидова Марія Русланівна",
+        "nameEN": "Davydova Mariia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Дяченко Валерія Віталіївна",
+        "nameEN": "Diachenko Valeriia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Закора Владислава Михайлівна",
+        "nameEN": "Zakora Vladyslava",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Казак Федір Олександрович ",
+        "nameEN": "Kazak Fedir",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Чорна Надія Олегівна",
+        "nameEN": "Chorna Nadiia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Крамаренко Альбіна Андріївна",
+        "nameEN": "Kramarenko Albina",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Попова Валерія Віталіївна",
+        "nameEN": "Popova Valeriia",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Станіцький Володимир Володимирович",
+        "nameEN": "Stanitskyi Volodymyr",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Калiнiн Тимофiй Миколайович",
+        "nameEN": "Kalinin Tymofii",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Кареліна Кароліна Сергіївна ",
+        "nameEN": "Karelina Karolina",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Лозінська Дарина Ігорівна",
+        "nameEN": "Lozinska Daryna",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Різник Владислав Романович",
+        "nameEN": "Riznyk Vladyslav",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Смолянінова Маргарита Віталівна",
+        "nameEN": "Smolianinova Marharyta",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Демінтієнко Анастасія Сергіївна",
+        "nameEN": "Demintiienko Anastasiia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Капітанова Софія Сергіївна",
+        "nameEN": "Kapitanova Sofiia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Кеварков Іван Євгенович ",
+        "nameEN": "Kevarkov Ivan",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Кравчук Нікіта Валентинович",
+        "nameEN": "Kravchuk Nikita",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Льовін Гордій Сергійович",
+        "nameEN": "Lovin Hordii",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Парамонов Тимур Валерійович",
+        "nameEN": "Paramonov Tymur",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Петренко Катерина Юріївна",
+        "nameEN": "Petrenko Kateryna",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Пузіков Олександр Євгенович",
+        "nameEN": "Puzikov Oleksandr",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Татаринцев Богдан Ярославович",
+        "nameEN": "Tataryntsev Bohdan",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: 3D-графіка",
+        "nominationEN": "Computer graphics: 3D graphics"
+    },
+{
+        "nameUA": "Дідківський Артем Олександрович",
         "nameEN": "Didkivskyi Artem",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Єфимов Артем",
-        "nameEN": "Yefymov Artem",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Здержко Євангеліна",
-        "nameEN": "Zderzhko Yevanhelina",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Кізченко Нікіта",
-        "nameEN": "Kizchenko Nikita",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Клюшник Владислав",
-        "nameEN": "Kliushnyk Vladyslav",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Тарасова Поліна",
-        "nameEN": "Tarasova Polina",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Юрчук Назар",
-        "nameEN": "Yurchuk Nazar",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Кравченко Ольга",
-        "nameEN": "Kravchenko Olha",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Кулапова Вікторія",
-        "nameEN": "Kulapova Viktoriia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Лантух Дарія",
-        "nameEN": "Lantukh Dariia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Лепенко Маргарита",
-        "nameEN": "Lepenko Marharyta",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Репетенко Ілля",
-        "nameEN": "Repetenko Illia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Тараніна Анастасія",
-        "nameEN": "Taranina Anastasiia",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Візуальне програмування",
-        "nominationEN": "Visual programming"
-    },
-{
-        "nameUA": "Карасьов Володимир",
-        "nameEN": "Karasov Volodymyr",
         "placeUA": 1,
         "placeEN": "1st",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
     },
 {
-        "nameUA": "Касаткін Павло",
-        "nameEN": "Kasatkin Pavlo",
+        "nameUA": "Пархомчук Артем Ігорович",
+        "nameEN": "Parkhomchuk Artem",
         "placeUA": 1,
         "placeEN": "1st",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
     },
 {
-        "nameUA": "Кіселичник Марко",
-        "nameEN": "Kiselychnyk Marko",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Прянічнікова Анна",
-        "nameEN": "Prianichnikova Anna",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Літвінов Кіріл",
-        "nameEN": "Litvinov Kiril",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Пасічник Максим",
-        "nameEN": "Pasichnyk Maksym",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Півовар Сергій",
-        "nameEN": "Pivovar Serhii",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Полянський Олександр",
-        "nameEN": "Polianskyi Oleksandr",
-        "placeUA": 1,
-        "placeEN": "1st",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Лісовський Кірілл",
-        "nameEN": "Lisovskyi Kirill",
+        "nameUA": "Кіслова Анастасія Сергіївна",
+        "nameEN": "Kislova Anastasiia",
         "placeUA": 2,
         "placeEN": "2nd",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
     },
 {
-        "nameUA": "Винарчук Володимир",
-        "nameEN": "Vynarchuk Volodymyr",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Персик Ярослав",
+        "nameUA": "Персик Ярослав Сергійович",
         "nameEN": "Persyk Yaroslav",
         "placeUA": 2,
         "placeEN": "2nd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Рудюк Дамір Андрійович",
+        "nameEN": "Rudiuk Damir",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Ковалевський Георгій Олександрович",
+        "nameEN": "Kovalevskyi Heorhii",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Лебедєва Діана Максимівна ",
+        "nameEN": "Lebedieva Diana",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Лебедєва Поліна Максимівна",
+        "nameEN": "Lebedieva Polina",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Пешко Анна Олексіївна",
+        "nameEN": "Peshko Anna",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Бузінова Ольга Олександрівна",
+        "nameEN": "Buzinova Olha",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Нестор Денис Миколайович",
+        "nameEN": "Nestor Denys",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Лізін Олексій Валерійович",
+        "nameEN": "Lizin Oleksii",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Бабічев Олександр Миколайович",
+        "nameEN": "Babichev Oleksandr",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Петренко Андрій Андрійович",
+        "nameEN": "Petrenko Andrii",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Крупніченко Марина Олегівна",
+        "nameEN": "Krupnichenko Maryna",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Чорна Єлизавета Миколаївна",
+        "nameEN": "Chorna Yelyzaveta",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Дудкін Дмитро Володимирович",
+        "nameEN": "Dudkin Dmytro",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Пронікова Марина Сергіївна",
+        "nameEN": "Pronikova Maryna",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Жиляк Іван Сергійович",
+        "nameEN": "Zhyliak Ivan",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Олефіренко Дмитро Володимирович",
+        "nameEN": "Olefirenko Dmytro",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Фоменко Іван Михайлович",
+        "nameEN": "Fomenko Ivan",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Косяк Андрій Дмитрович",
+        "nameEN": "Kosiak Andrii",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Літвінов Кіріл Олександрович",
+        "nameEN": "Litvinov Kiril",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Візуальне програмування",
+        "nominationEN": "Visual programming"
+    },
+{
+        "nameUA": "Василенченко Ірина Вікторівна",
+        "nameEN": "Vasylenchenko Iryna",
+        "placeUA": 1,
+        "placeEN": "1st",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Петренко Євгеній",
-        "nameEN": "Petrenko Yevhenii",
+        "nameUA": "Ільчук Маріна Русланівна",
+        "nameEN": "Ilchuk Marina",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Климчук Сергій Сергійович",
+        "nameEN": "Klymchuk Serhii",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Лукашук Олександр Васильович",
+        "nameEN": "Lukashuk Oleksandr",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Навозняк Владислав Віталійович",
+        "nameEN": "Navozniak Vladyslav",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Партика Софія Станіславівна",
+        "nameEN": "Partyka Sofiia",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Сюсюрченко Олег Сергійович",
+        "nameEN": "Siusiurchenko Oleh",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Гаряча Вікторія Олександрівна",
+        "nameEN": "Hariacha Viktoriia",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Давиденко Дар’я Сергіївна",
+        "nameEN": "Davydenko Daria",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Богдана Верещак Олександрівна",
+        "nameEN": "Bohdana Vereshchak",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Товстік Віталій",
-        "nameEN": "Tovstik Vitalii",
+        "nameUA": "Губенко Владислав Андрійович ",
+        "nameEN": "Hubenko Vladyslav",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Лівандовська Анастасія",
-        "nameEN": "Livandovska Anastasiia",
+        "nameUA": "Корсак Выкторія Валентинівна ",
+        "nameEN": "Korsak Vыktoriia",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Майдан Тарас",
-        "nameEN": "Maidan Taras",
+        "nameUA": "Курило Ігор Миколайович",
+        "nameEN": "Kurylo Ihor",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Перець Яна",
-        "nameEN": "Perets Yana",
+        "nameUA": "Лантух Дарія Григорівна",
+        "nameEN": "Lantukh Dariia",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Петленко Дар'я",
-        "nameEN": "Petlenko Daria",
+        "nameUA": "Музичко Ілля Ігорович",
+        "nameEN": "Muzychko Illia",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Сватко Валерій",
-        "nameEN": "Svatko Valerii",
+        "nameUA": "Пересунько Мілана Богданівна",
+        "nameEN": "Peresunko Milana",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Сендецька Юлія",
-        "nameEN": "Sendetska Yuliia",
+        "nameUA": "Щуцький Павло",
+        "nameEN": "Shchutskyi Pavlo",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Тарасенко Євген",
-        "nameEN": "Tarasenko Yevhen",
-        "placeUA": 2,
-        "placeEN": "2nd",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Ходак Дмитро",
+        "nameUA": "Ходак Дмитро Сергійович",
         "nameEN": "Khodak Dmytro",
         "placeUA": 2,
         "placeEN": "2nd",
@@ -2584,79 +2440,167 @@
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Білінський Артем",
-        "nameEN": "Bilinskyi Artem",
+        "nameUA": "Спориш Марина Сергіївна",
+        "nameEN": "Sporysh Maryna",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Майдан Тарас Олегович",
+        "nameEN": "Maidan Taras",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Крупіна Єва Федірівна",
+        "nameEN": "Krupina Yeva Fedirivna",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Богдан Світлана",
-        "nameEN": "Bohdan Svitlana",
+        "nameUA": "Шашкова Аліса Костянтинівна",
+        "nameEN": "Shashkova Alisa",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Бричак Ольга",
-        "nameEN": "Brychak Olha",
+        "nameUA": "Близниченко Владислав Олексійович",
+        "nameEN": "Blyznychenko Vladyslav",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Гребенюк Марія",
-        "nameEN": "Hrebeniuk Mariia",
+        "nameUA": "Василик Дарія Миколаївна",
+        "nameEN": "Vasylyk Dariia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Дейдей Тимофій",
-        "nameEN": "Deidei Tymofii",
+        "nameUA": "Волошин Назар Олександрович",
+        "nameEN": "Voloshyn Nazar",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Жеребко Петро",
-        "nameEN": "Zherebko Petro",
+        "nameUA": "Герасимчук Дмитро Олександрович",
+        "nameEN": "Herasymchuk Dmytro",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Жук Єлизавета",
-        "nameEN": "Zhuk Yelyzaveta",
+        "nameUA": "Денищенко Дар'я Сергіївна",
+        "nameEN": "Denyshchenko Daria",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Робич Вероніка",
-        "nameEN": "Robych Veronika",
+        "nameUA": "Дидика Оксана Олександрівна",
+        "nameEN": "Dydyka Oksana",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Чиборовський Владислав",
-        "nameEN": "Chyborovskyi Vladyslav",
+        "nameUA": "Домбровський Володимир Віталійович",
+        "nameEN": "Dombrovskyi Volodymyr",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Чижевський Володимир",
+        "nameUA": "Закора Віта Віталіївна",
+        "nameEN": "Zakora Vita",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Кудрань Ольга Павлівна",
+        "nameEN": "Kudran Olha",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Лівандовська Анастасія Олегівна",
+        "nameEN": "Livandovska Anastasiia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Мацієвський Данило Миколайович",
+        "nameEN": "Matsiievskyi Danylo",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Сінявін Радомір Сергійович ",
+        "nameEN": "Siniavin Radomir",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Тарасенко Євген Леонідович",
+        "nameEN": "Tarasenko Yevhen",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Тєлєшов Андрій Леонідович",
+        "nameEN": "Tielieshov Andrii",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Хорунжа Анастасія Володимирівна",
+        "nameEN": "Khorunzha Anastasiia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Цебро Костянтин Михайлович",
+        "nameEN": "Tsebro Kostiantyn",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Чижевський Володимир Володимирович",
         "nameEN": "Chyzhevskyi Volodymyr",
         "placeUA": 3,
         "placeEN": "3rd",
@@ -2664,124 +2608,275 @@
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Шилкіна Софія",
-        "nameEN": "Shylkina Sofiia",
+        "nameUA": "Яцентюк Ілля Станіславович",
+        "nameEN": "Yatsentiuk Illia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Краснюкова Ганна",
-        "nameEN": "Krasniukova Hanna",
+        "nameUA": "Єфимов Артем Олександрович ",
+        "nameEN": "Yefymov Artem",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Ксенишина Марія",
-        "nameEN": "Ksenyshyna Mariia",
+        "nameUA": "Мироненко Костянтин Юрійович",
+        "nameEN": "Myronenko Kostiantyn",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Куліш Сергій",
-        "nameEN": "Kulish Serhii",
+        "nameUA": "Погорілий Едуард Валентинович",
+        "nameEN": "Pohorilyi Eduard",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Мисько Євген",
-        "nameEN": "Mysko Yevhen",
+        "nameUA": "Потоцкій Максим Володимирович",
+        "nameEN": "Pototskii Maksym",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Моргун Андрій",
-        "nameEN": "Morhun Andrii",
+        "nameUA": "Кирноз Богдан Володимирович",
+        "nameEN": "Kyrnoz Bohdan",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Нікора Анатолій",
-        "nameEN": "Nikora Anatolii",
+        "nameUA": "Плескань Владислав Павлович",
+        "nameEN": "Pleskan Vladyslav",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Польовий Дмитро",
-        "nameEN": "Polovyi Dmytro",
+        "nameUA": "Саєнко Олександр Іванович",
+        "nameEN": "Saienko Oleksandr",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Полюхович Кирило",
-        "nameEN": "Poliukhovych Kyrylo",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Попов Артем",
-        "nameEN": "Popov Artem",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Самофатов Григорій",
-        "nameEN": "Samofatov Hryhorii",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Строкаченко Володимир",
-        "nameEN": "Strokachenko Volodymyr",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Цищук Микола",
-        "nameEN": "Tsyshchuk Mykola",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-{
-        "nameUA": "Швець Ірина",
-        "nameEN": "Shvets Iryna",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Вебдизайн",
-        "nominationEN": "Web design"
-    },
-    {
-        "nameUA": "Антошко Юлія",
-        "nameEN": "Antoshko Yuliia",
+        "nameUA": "Кулібаба Нікіта Сергійович",
+        "nameEN": "Kulibaba Nikita",
         "placeUA": 1,
         "placeEN": "1st",
-        "nominationUA": "Комп'ютерна графіка: Растрова графіка",
-        "nominationEN": "Computer graphics: Raster graphics"
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Ненька Максим Сергійович",
+        "nameEN": "Nenka Maksym",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Демченко Андрій Віталійович",
+        "nameEN": "Demchenko Andrii",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Казимірський Максим Олегович",
+        "nameEN": "Kazymirskyi Maksym",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Олінійчук Анастасія Русланівна",
+        "nameEN": "Oliniichuk Anastasiia",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Качан Поліна Андріївна ",
+        "nameEN": "Kachan Polina",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Сиромятникова Дарʼя Олександрівна",
+        "nameEN": "Syromiatnykova Daria",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Чекота Максим Олексійович",
+        "nameEN": "Chekota Maksym",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Скаковський Тимур Олегович ",
+        "nameEN": "Skakovskyi Tymur",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Ліостаєва Олена Олегівна ",
+        "nameEN": "Liostaieva Olena",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Саннікова Софія Михайлівна",
+        "nameEN": "Sannikova Sofiia",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Чудновський Єгор Володимирович",
+        "nameEN": "Chudnovskyi Yehor",
+        "placeUA": 1,
+        "placeEN": "1st",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Вачура Віолетта Олегівна ",
+        "nameEN": "Vachura Violetta",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Донцов Данило Михайлович",
+        "nameEN": "Dontsov Danylo",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Тимур Біліходзе Джумберійович",
+        "nameEN": "Tymur Bilikhodze",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Чудновський Єгор Володимирович",
+        "nameEN": "Chudnovskyi Yehor",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Рацин Ігор Віталійович",
+        "nameEN": "Ratsyn Ihor",
+        "placeUA": 2,
+        "placeEN": "2nd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Іванова Катерина Володимирівна",
+        "nameEN": "Ivanova Kateryna",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Калiнiн Тимофiй Миколайович",
+        "nameEN": "Kalinin Tymofii",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Летута Артем Володимирович",
+        "nameEN": "Letuta Artem",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Мосійчук Владислав Олександрович",
+        "nameEN": "Mosiichuk Vladyslav",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Сабадишин Ярослав Олександрович",
+        "nameEN": "Sabadyshyn Yaroslav",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Савенков Максим Олександрович",
+        "nameEN": "Savenkov Maksym",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Свириденко Данило Сергійович",
+        "nameEN": "Svyrydenko Danylo",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Шухардін Назар Олексійович",
+        "nameEN": "Shukhardin Nazar",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Хаблова Катерина Дмитрівна",
+        "nameEN": "Khablova Kateryna",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Вебдизайн",
+        "nominationEN": "Web design"
     }
-
 ]

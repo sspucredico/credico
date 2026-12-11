@@ -1,38 +1,50 @@
 [
 {
-        "nameUA": "prof. Ing. Jozef Zajac, CSc.",
-        "nameEN": "prof. Ing. Jozef Zajac, CSc."
+        "nameUA": "Shyrin Artem Leonidovych ",
+        "nameEN": "Artem Shyrin"
+    },
+{
+        "nameUA": "Gorbova Alexandra Viktorovna",
+        "nameEN": "Alexandra Gorbova"
     },
 {
         "nameUA": "Адикевич Наталія Василівна",
         "nameEN": "Nataliia Adykevych"
     },
 {
-        "nameUA": "Алєка Галина Ігорівна",
-        "nameEN": "Halyna Alieka"
-    },
-{
-        "nameUA": "Андрієвська Віра Михайлівна",
-        "nameEN": "Vira Andriievska"
-    },
-{
-        "nameUA": "Антонюк Оксана Петрівна",
+        "nameUA": "Антонюк Оксана Пертівна",
         "nameEN": "Oksana Antoniuk"
+    },
+{
+        "nameUA": "Артем Ширін Леонідович",
+        "nameEN": "Shyrin Artem"
+    },
+{
+        "nameUA": "Бабюк Наталя Петрівна",
+        "nameEN": "Natalia Babiuk"
+    },
+{
+        "nameUA": "Батурін Марія Михайлівна",
+        "nameEN": "Mariia Baturin"
+    },
+{
+        "nameUA": "Бевз Світлана Володимирівна",
+        "nameEN": "Svitlana Bevz"
+    },
+{
+        "nameUA": "Бєла Лілія Петрівна",
+        "nameEN": "Liliia Biela"
     },
 {
         "nameUA": "Білий Роман Теодорович",
         "nameEN": "Roman Bilyi"
     },
 {
-        "nameUA": "Благій Олена Юріївна ",
-        "nameEN": "Olena Blahii"
+        "nameUA": "Біліченко Віктор Вікторович",
+        "nameEN": "Viktor Bilichenko"
     },
 {
-        "nameUA": "Блищак Світлана Богданівна",
-        "nameEN": "Svitlana Blyshchak"
-    },
-{
-        "nameUA": "Боднарчук Тетяна Валеріївна ",
+        "nameUA": "Боднарчук Тетяна Валеріївна",
         "nameEN": "Tetiana Bodnarchuk"
     },
 {
@@ -40,24 +52,24 @@
         "nameEN": "Valentyna Bozhko"
     },
 {
-        "nameUA": "Бойко Любов Анатоліївна",
-        "nameEN": "Liubov Boiko"
+        "nameUA": "Бойко Анна Євгеніївна",
+        "nameEN": "Anna Boiko"
     },
 {
         "nameUA": "Болтач Світлана Вікторівна",
         "nameEN": "Svitlana Boltach"
     },
 {
+        "nameUA": "Бондар Ірина Юріївна ",
+        "nameEN": "Iryna Bondar"
+    },
+{
         "nameUA": "Бондаренко Тетяна Володимирівна",
         "nameEN": "Tetiana Bondarenko"
     },
 {
-        "nameUA": "Борисов Вячеслав Вікторович",
-        "nameEN": "Viacheslav Borysov"
-    },
-{
-        "nameUA": "Боровик Юлія Анатоліївна",
-        "nameEN": "Yuliia Borovyk"
+        "nameUA": "Бондарчук Ольга Сергіївна",
+        "nameEN": "Olha Bondarchuk"
     },
 {
         "nameUA": "Борщенко Ольга Миколаївна",
@@ -68,44 +80,44 @@
         "nameEN": "Roman Brosh"
     },
 {
-        "nameUA": "Буяджи Ольга Василівна",
-        "nameEN": "Olha Buiadzhy"
+        "nameUA": "Булатов Валерій Анаталійович",
+        "nameEN": "Valerii Bulatov"
     },
 {
-        "nameUA": "Вадим Сергійович Петраш",
-        "nameEN": "Serhiiovych Vadym"
+        "nameUA": "Бурбело Сергій Миколайович",
+        "nameEN": "Serhii Burbelo"
+    },
+{
+        "nameUA": "Вакалюк Тетяна Анатоліївна",
+        "nameEN": "Tetiana Vakaliuk"
+    },
+{
+        "nameUA": "Валерій Анатолійович Булатов",
+        "nameEN": "Anatoliiovych Valerii"
     },
 {
         "nameUA": "Варганова Діна Олександрівна",
         "nameEN": "Dina Varhanova"
     },
 {
-        "nameUA": "Варгас Віра Михайлівна",
-        "nameEN": "Vira Varhas"
-    },
-{
-        "nameUA": "Величко Олександра Іванівна",
-        "nameEN": "Oleksandra Velychko"
-    },
-{
-        "nameUA": "Вернер Ілля Володимирович",
-        "nameEN": "Illia Verner"
+        "nameUA": "Василишина Оксана Олександрівна",
+        "nameEN": "Oksana Vasylyshyna"
     },
 {
         "nameUA": "Вістовський Микола Миколайович",
         "nameEN": "Mykola Vistovskyi"
     },
 {
-        "nameUA": "Владимиров Максим Ігорович",
-        "nameEN": "Maksym Vladymyrov"
+        "nameUA": "Владико Олександр Борисович",
+        "nameEN": "Oleksandr Vladyko"
     },
 {
-        "nameUA": "Владислав Митрофан Сергеевич",
-        "nameEN": "Mytrofan Vladyslav"
+        "nameUA": "Владислав Вячеславович Каскін",
+        "nameEN": "Viacheslavovych Vladyslav"
     },
 {
-        "nameUA": "Вовк Олександр Володимирович",
-        "nameEN": "Oleksandr Vovk"
+        "nameUA": "Войтко Вікторія Вікторівна",
+        "nameEN": "Viktoriia Voitko"
     },
 {
         "nameUA": "Войтко Вікторія Володимирівна",
@@ -116,8 +128,8 @@
         "nameEN": "Larysa Voronenko"
     },
 {
-        "nameUA": "Гавриляк Сніжана Михайлівна",
-        "nameEN": "Snizhana Havryliak"
+        "nameUA": "Гавенко Олег Віталійович",
+        "nameEN": "Oleh Havenko"
     },
 {
         "nameUA": "Галдун Олена Олексіївна",
@@ -128,108 +140,80 @@
         "nameEN": "Nataliia Hnedko"
     },
 {
-        "nameUA": "Гонтова Сніжана Петрівна",
-        "nameEN": "Snizhana Hontova"
+        "nameUA": "Гончарова Світлана Павлівна",
+        "nameEN": "Svitlana Honcharova"
     },
 {
-        "nameUA": "Горгут Мар'яна Ярославівна",
-        "nameEN": "Mariana Horhut"
+        "nameUA": "Горбова Олександра Вікторівна ",
+        "nameEN": "Oleksandra Horbova"
     },
 {
-        "nameUA": "Горя Наталія Валеріївна",
-        "nameEN": "Nataliia Horia"
+        "nameUA": "Горшкова Анна Алімівна",
+        "nameEN": "Anna Horshkova"
+    },
+{
+        "nameUA": "Горшкова Ганна Алімівна",
+        "nameEN": "Hanna Horshkova"
+    },
+{
+        "nameUA": "Гремякіна Дарья Сергіївна ",
+        "nameEN": "Daria Hremiakina"
     },
 {
         "nameUA": "Григорчук Вікторія Любомирівна",
         "nameEN": "Viktoriia Hryhorchuk"
     },
 {
-        "nameUA": "Гурьєва Алла Олександрівна ",
-        "nameEN": "Alla Hurieva"
-    },
-{
         "nameUA": "Дегтярьова Неля Валентинівна",
         "nameEN": "Nelia Dehtiarova"
-    },
-{
-        "nameUA": "Дейнеко Жанна Валентинівна",
-        "nameEN": "Zhanna Deineko"
     },
 {
         "nameUA": "Дмитришин Олександра Богданівна",
         "nameEN": "Oleksandra Dmytryshyn"
     },
 {
-        "nameUA": "Долик Ольга Юріївна",
-        "nameEN": "Olha Dolyk"
+        "nameUA": "Дробніца Ірина Петрівна",
+        "nameEN": "Iryna Drobnitsa"
     },
 {
-        "nameUA": "Дорошкова Ольга Михайлівна",
-        "nameEN": "Olha Doroshkova"
+        "nameUA": "Дубневич Мирослава Миронівна",
+        "nameEN": "Myroslava Dubnevych"
     },
 {
         "nameUA": "Дума Наталія Вікторівна",
         "nameEN": "Nataliia Duma"
     },
 {
-        "nameUA": "Дунець Олександра Олександрівна",
-        "nameEN": "Oleksandra Dunets"
-    },
-{
         "nameUA": "Дущенко Ольга Сергіївна",
         "nameEN": "Olha Dushchenko"
     },
 {
-        "nameUA": "Євсєєв Олексій Сергійович ",
-        "nameEN": "Oleksii Yevsieiev"
+        "nameUA": "Житеньова Наталя Василівна",
+        "nameEN": "Natalia Zhytenova"
     },
 {
-        "nameUA": "Єгорова Анастасія Олександрівна",
-        "nameEN": "Anastasiia Yehorova"
+        "nameUA": "Жмуренко Ольга Іванівна",
+        "nameEN": "Olha Zhmurenko"
     },
 {
-        "nameUA": "Єгорова Анастасія Олександрівна ",
-        "nameEN": "Anastasiia Yehorova"
-    },
-{
-        "nameUA": "Єфремова Олена Леонідівна",
-        "nameEN": "Olena Yefremova"
-    },
-{
-        "nameUA": "Житєньова Наталія Василівна",
-        "nameEN": "Nataliia Zhytienova"
-    },
-{
-        "nameUA": "Жученко Анастасія Олександрівна ",
-        "nameEN": "Anastasiia Zhuchenko"
-    },
-{
-        "nameUA": "Забокова Олена Миколаївна",
-        "nameEN": "Olena Zabokova"
+        "nameUA": "Завальнюк Євгеній Константинович",
+        "nameEN": "Yevhenii Zavalniuk"
     },
 {
         "nameUA": "Залозна Владислава Анатоліївна",
         "nameEN": "Vladyslava Zalozna"
     },
 {
-        "nameUA": "Зарянкіна Світлана Олегівна",
-        "nameEN": "Svitlana Zariankina"
+        "nameUA": "Заремба Ярослав Віталійович",
+        "nameEN": "Yaroslav Zaremba"
     },
 {
-        "nameUA": "Заяць Мирослава Романівна",
-        "nameEN": "Myroslava Zaiats"
+        "nameUA": "Зіненко Аліна Віталвївна",
+        "nameEN": "Alina Zinenko"
     },
 {
-        "nameUA": "Зіменс Юлія Вікторівна",
-        "nameEN": "Yuliia Zimens"
-    },
-{
-        "nameUA": "Змерзлюк Олександр Васильович",
-        "nameEN": "Oleksandr Zmerzliuk"
-    },
-{
-        "nameUA": "Зощук Валерія Олександрівна",
-        "nameEN": "Valeriia Zoshchuk"
+        "nameUA": "Зміївська Ірина Віталіївна ",
+        "nameEN": "Iryna Zmiivska"
     },
 {
         "nameUA": "Зубенко Світлана Олегівна",
@@ -244,36 +228,40 @@
         "nameEN": "Nataliia Ivlieva"
     },
 {
-        "nameUA": "Ільчишин Сергій Сергійович",
-        "nameEN": "Serhii Ilchyshyn"
-    },
-{
-        "nameUA": "Ірха Ольга Миколаївна",
-        "nameEN": "Olha Irkha"
-    },
-{
-        "nameUA": "Йорж Валентина Іванівна",
-        "nameEN": "Valentyna Yorzh"
+        "nameUA": "Ільченко Анастасія Володимирівна",
+        "nameEN": "Anastasiia Ilchenko"
     },
 {
         "nameUA": "Кабанова Олена Петрівна",
         "nameEN": "Olena Kabanova"
     },
 {
-        "nameUA": "Калачевський Євгеній Миколайович ",
+        "nameUA": "Калачевський Євгеній Миколайович",
         "nameEN": "Yevhenii Kalachevskyi"
+    },
+{
+        "nameUA": "Калмикова Тетяна Василівна",
+        "nameEN": "Tetiana Kalmykova"
     },
 {
         "nameUA": "Кархут Уляна Ігорівна",
         "nameEN": "Uliana Karkhut"
     },
 {
-        "nameUA": "Кашина Ганна Сергіївна",
-        "nameEN": "Hanna Kashyna"
+        "nameUA": "Карявка Сергій Сергійович",
+        "nameEN": "Serhii Kariavka"
     },
 {
-        "nameUA": "Кашук Олександр Миколайович",
-        "nameEN": "Oleksandr Kashuk"
+        "nameUA": "Каскін Владислав Вячеславович ",
+        "nameEN": "Vladyslav Kaskin"
+    },
+{
+        "nameUA": "Касянова Тетяна Сергіївна",
+        "nameEN": "Tetiana Kasianova"
+    },
+{
+        "nameUA": "Кашина Ганна Сергіївна",
+        "nameEN": "Hanna Kashyna"
     },
 {
         "nameUA": "Квітко Оксана Степанівна",
@@ -288,40 +276,24 @@
         "nameEN": "Tetiana Kyselova"
     },
 {
-        "nameUA": "Кізім Світлана Степанівна",
-        "nameEN": "Svitlana Kizim"
-    },
-{
-        "nameUA": "Кізім Світлана Степанівна ",
-        "nameEN": "Svitlana Kizim"
-    },
-{
-        "nameUA": "Кілініч Сергій Володимирович",
-        "nameEN": "Serhii Kilinich"
-    },
-{
-        "nameUA": "Кіслухіна Ганна Олександрівна",
-        "nameEN": "Hanna Kislukhina"
-    },
-{
-        "nameUA": "Кладова Світлана Миколаївна",
-        "nameEN": "Svitlana Kladova"
-    },
-{
         "nameUA": "Клєба Анна Іванівна",
         "nameEN": "Anna Klieba"
     },
 {
-        "nameUA": "Кліман Олександр Миколайович",
-        "nameEN": "Oleksandr Kliman"
-    },
-{
-        "nameUA": "Коваленко Валерія Валеріївна",
+        "nameUA": "Коваленко Валерія Валеріївна ",
         "nameEN": "Valeriia Kovalenko"
     },
 {
-        "nameUA": "Ковальчук Ірина Михайлівна",
-        "nameEN": "Iryna Kovalchuk"
+        "nameUA": "Коваленко Надія Петрівна",
+        "nameEN": "Nadiia Kovalenko"
+    },
+{
+        "nameUA": "Коватнюк Максим",
+        "nameEN": "Maksym Kovatniuk"
+    },
+{
+        "nameUA": "Ковианюк Максим Сергійович",
+        "nameEN": "Maksym Kovyaniuk"
     },
 {
         "nameUA": "Ковтанюк Інна Ігорівна",
@@ -332,92 +304,84 @@
         "nameEN": "Maksym Kovtaniuk"
     },
 {
-        "nameUA": "Кожухар Жанна Вікторівна",
-        "nameEN": "Zhanna Kozhukhar"
-    },
-{
-        "nameUA": "Кожухар Жанна Вікторівна ",
-        "nameEN": "Zhanna Kozhukhar"
-    },
-{
-        "nameUA": "Козенко Тамара Іванівна",
-        "nameEN": "Tamara Kozenko"
+        "nameUA": "Козицька Юлія Валеріївна",
+        "nameEN": "Yuliia Kozytska"
     },
 {
         "nameUA": "Колісник Ольга Василівна",
         "nameEN": "Olha Kolisnyk"
     },
 {
-        "nameUA": "Кондратюк Наталія Олександрівна",
-        "nameEN": "Nataliia Kondratiuk"
+        "nameUA": "Колмакова Віра Олексіївна",
+        "nameEN": "Vira Kolmakova"
     },
 {
-        "nameUA": "Корольова Марина Валеріївна",
-        "nameEN": "Maryna Korolova"
+        "nameUA": "Кострюкова Юлія Олександрівна ",
+        "nameEN": "Yuliia Kostriukova"
+    },
+{
+        "nameUA": "Костюк Сурен Суренович",
+        "nameEN": "Suren Kostiuk"
     },
 {
         "nameUA": "Костюкова Катерина Станіславівна",
         "nameEN": "Kateryna Kostiukova"
     },
 {
-        "nameUA": "Кочегарова Світлани Володимирівна ",
-        "nameEN": "Svitlany Kocheharova"
+        "nameUA": "Кофтанюк Максим Сергійович",
+        "nameEN": "Maksym Koftaniuk"
+    },
+{
+        "nameUA": "Кочегарова Світлана Володимирівна",
+        "nameEN": "Svitlana Kocheharova"
+    },
+{
+        "nameUA": "Кравець Галина ",
+        "nameEN": "Halyna Kravets"
+    },
+{
+        "nameUA": "Красюк Ірина Олександрівна",
+        "nameEN": "Iryna Krasiuk"
     },
 {
         "nameUA": "Кривонос Володимир Олександрович",
         "nameEN": "Volodymyr Kryvonos"
     },
 {
-        "nameUA": "Криворучко Інна",
+        "nameUA": "Криворучко Інна Ігорівна",
         "nameEN": "Inna Kryvoruchko"
     },
 {
-        "nameUA": "Крижановський Богдан Юрійович",
-        "nameEN": "Bohdan Kryzhanovskyi"
+        "nameUA": "Кустра Наталія Омелянівна",
+        "nameEN": "Nataliia Kustra"
     },
 {
-        "nameUA": "Кропивник  Олександра Олександрівна ",
-        "nameEN": "Oleksandra Kropyvnyk"
-    },
-{
-        "nameUA": "Кургуз-Ставратій Марія Віталіївна",
-        "nameEN": "Mariia Kurhuz-Stavratii"
-    },
-{
-        "nameUA": "Куроп'ятников Антон Олександрович",
-        "nameEN": "Anton Kuropiatnykov"
-    },
-{
-        "nameUA": "Кученьова Тетяна Володимірівна",
-        "nameEN": "Tetiana Kuchenova"
-    },
-{
-        "nameUA": "Левченко Катерина Василівна ",
-        "nameEN": "Kateryna Levchenko"
-    },
-{
-        "nameUA": "Лисаченко Оксана Миколаїна",
-        "nameEN": "Oksana Lysachenko"
-    },
-{
-        "nameUA": "Лісогор Алла Вікторівна",
-        "nameEN": "Alla Lisohor"
+        "nameUA": "Лізін Олексій Валерійович",
+        "nameEN": "Oleksii Lizin"
     },
 {
         "nameUA": "Лозова Ніна Михайлівна",
         "nameEN": "Nina Lozova"
     },
 {
-        "nameUA": "Малахова Соф'я Євгенівна",
-        "nameEN": "Sofia Malakhova"
+        "nameUA": "Люта Оксана Богданівна",
+        "nameEN": "Oksana Liuta"
+    },
+{
+        "nameUA": "Маковецька Анастасія Олегівна",
+        "nameEN": "Anastasiia Makovetska"
+    },
+{
+        "nameUA": "Мандибура Тетяна Володимирівна",
+        "nameEN": "Tetiana Mandybura"
     },
 {
         "nameUA": "Манько Інна Володимирівна",
         "nameEN": "Inna Manko"
     },
 {
-        "nameUA": "Марія Герун Іванівна",
-        "nameEN": "Herun Mariia"
+        "nameUA": "Манько Надія Миколаївна",
+        "nameEN": "Nadiia Manko"
     },
 {
         "nameUA": "Мартиняк Оксана Михайлівна",
@@ -432,52 +396,36 @@
         "nameEN": "Anastasiia Machohan"
     },
 {
-        "nameUA": "Медведєва Світлана Валеріївна",
-        "nameEN": "Svitlana Medvedieva"
+        "nameUA": "Медвеедєва Світлана Валеріївна",
+        "nameEN": "Svitlana Medveedieva"
     },
 {
-        "nameUA": "Мельников Олександр Юрійович",
-        "nameEN": "Oleksandr Melnykov"
+        "nameUA": "Медвідь Михайло Михайлович",
+        "nameEN": "Mykhailo Medvid"
     },
 {
-        "nameUA": "Мельничук Олексій Олександрович",
-        "nameEN": "Oleksii Melnychuk"
+        "nameUA": "Мельник Руслан Ярославович",
+        "nameEN": "Ruslan Melnyk"
     },
 {
         "nameUA": "Мирошниченко Мар'яна Володимирівка ",
         "nameEN": "Mariana Myroshnychenko"
     },
 {
-        "nameUA": "Митрофанов Владислав Сергійович",
-        "nameEN": "Vladyslav Mytrofanov"
+        "nameUA": "Михайленко Аліна Андріївна",
+        "nameEN": "Alina Mykhailenko"
     },
 {
-        "nameUA": "Михайльо Вадим Сергійович",
-        "nameEN": "Vadym Mykhailo"
-    },
-{
-        "nameUA": "Михальчук Ірина Ігорівна",
-        "nameEN": "Iryna Mykhalchuk"
-    },
-{
-        "nameUA": "Михальчук Олена Миколаївна",
-        "nameEN": "Olena Mykhalchuk"
-    },
-{
-        "nameUA": "Мізюк Вікторія Анатоліївна",
-        "nameEN": "Viktoriia Miziuk"
+        "nameUA": "Міхайлуца Олена Миколаївна",
+        "nameEN": "Olena Mikhailutsa"
     },
 {
         "nameUA": "Міюшкович Юлія Георгіївна",
         "nameEN": "Yuliia Miiushkovych"
     },
 {
-        "nameUA": "Монастирська Ірина Олександрівна",
-        "nameEN": "Iryna Monastyrska"
-    },
-{
-        "nameUA": "Моренко Олексій Олексійович",
-        "nameEN": "Oleksii Morenko"
+        "nameUA": "Моключенко Ольга Олегівна",
+        "nameEN": "Olha Mokliuchenko"
     },
 {
         "nameUA": "Морквян Ірина В'ячеславівна",
@@ -488,96 +436,104 @@
         "nameEN": "Olena Moroz"
     },
 {
-        "nameUA": "Мосійчук Юлія Миколаївна",
-        "nameEN": "Yuliia Mosiichuk"
+        "nameUA": "Мосіюк Олександр Олександрович",
+        "nameEN": "Oleksandr Mosiiuk"
     },
 {
-        "nameUA": "Москаленко Марина Володимирівна",
-        "nameEN": "Maryna Moskalenko"
-    },
-{
-        "nameUA": "Музичук Роман Миколайович",
-        "nameEN": "Roman Muzychuk"
+        "nameUA": "Москвін Владислав Володимирович ",
+        "nameEN": "Vladyslav Moskvin"
     },
 {
         "nameUA": "Мушинська Оксана Романівна",
         "nameEN": "Oksana Mushynska"
     },
 {
-        "nameUA": "Наумович Анна Ярославівна",
-        "nameEN": "Anna Naumovych"
+        "nameUA": "Невесенко Олена Вiкторiвна",
+        "nameEN": "Olena Nevesenko"
     },
 {
-        "nameUA": "Нечволода Людмила Володимирівна",
-        "nameEN": "Liudmyla Nechvoloda"
+        "nameUA": "Нефьодова Інна Віталіївна",
+        "nameEN": "Inna Nefodova"
     },
 {
-        "nameUA": "Опанасенко Алла Сергіївна",
-        "nameEN": "Alla Opanasenko"
+        "nameUA": "Олександр Віталійович Плахотський ",
+        "nameEN": "Vitaliiovych Oleksandr"
     },
 {
-        "nameUA": "Орел Ганна Олегівна",
-        "nameEN": "Hanna Orel"
+        "nameUA": "Онищенко Яна Юріївна",
+        "nameEN": "Yana Onyshchenko"
     },
 {
         "nameUA": "Орел Ірина Станіславівна",
         "nameEN": "Iryna Orel"
     },
 {
-        "nameUA": "Остапчук Наталія Олександрівна",
-        "nameEN": "Nataliia Ostapchuk"
-    },
-{
-        "nameUA": "Остапчук Наталя Олександрівна",
-        "nameEN": "Natalia Ostapchuk"
-    },
-{
-        "nameUA": "Острога Марія Михайлівна",
-        "nameEN": "Mariia Ostroha"
-    },
-{
-        "nameUA": "Охременко Наталія Олексіївна",
-        "nameEN": "Nataliia Okhremenko"
-    },
-{
-        "nameUA": "Павленко Радіон Констянтинович ",
-        "nameEN": "Radion Pavlenko"
+        "nameUA": "Острогляд Олена Валодимирівна",
+        "nameEN": "Olena Ostrohliad"
     },
 {
         "nameUA": "Павлікович Світлана Богданівна",
         "nameEN": "Svitlana Pavlikovych"
     },
 {
+        "nameUA": "Панасенко Олексій Борисович",
+        "nameEN": "Oleksii Panasenko"
+    },
+{
+        "nameUA": "Паничок Роза Ярославівна",
+        "nameEN": "Roza Panychok"
+    },
+{
+        "nameUA": "Паничок Розалія Ярославівна ",
+        "nameEN": "Rozaliia Panychok"
+    },
+{
         "nameUA": "Паранчич Наталія Ігорівна",
         "nameEN": "Nataliia Paranchych"
     },
 {
-        "nameUA": "Пашечко Анастасія Євгенівна ",
-        "nameEN": "Anastasiia Pashechko"
+        "nameUA": "Пасько Анатолій Іванович",
+        "nameEN": "Anatolii Pasko"
     },
 {
-        "nameUA": "Петраш Вадим Сергійович",
-        "nameEN": "Vadym Petrash"
+        "nameUA": "Пашечко Анастасія Евгенівна",
+        "nameEN": "Anastasiia Pashechko"
     },
 {
         "nameUA": "Петренко Сергій Іванович",
         "nameEN": "Serhii Petrenko"
     },
 {
-        "nameUA": "Пилипенко Ольга Сергіївна",
-        "nameEN": "Olha Pylypenko"
+        "nameUA": "Петрук Алла Михайлівна",
+        "nameEN": "Alla Petruk"
+    },
+{
+        "nameUA": "Пилипчак Наталія Олександрівна",
+        "nameEN": "Nataliia Pylypchak"
+    },
+{
+        "nameUA": "Пиріжок Ольга Геннадіївна",
+        "nameEN": "Olha Pyrizhok"
     },
 {
         "nameUA": "Пироженко Павло Васильович",
         "nameEN": "Pavlo Pyrozhenko"
     },
 {
+        "nameUA": "Півторацький Олександр Юрійович",
+        "nameEN": "Oleksandr Pivtoratskyi"
+    },
+{
+        "nameUA": "Пігур-Пастернак Ольга Миколаївна",
+        "nameEN": "Olha Pihur-Pasternak"
+    },
+{
         "nameUA": "Плахотський Олександр Віталійович",
         "nameEN": "Oleksandr Plakhotskyi"
     },
 {
-        "nameUA": "Площанська Надія Петрівна",
-        "nameEN": "Nadiia Ploshchanska"
+        "nameUA": "Поворознюк Світлана Миколаївна ",
+        "nameEN": "Svitlana Povorozniuk"
     },
 {
         "nameUA": "Погорлюк Катерина Валеріївна",
@@ -588,8 +544,8 @@
         "nameEN": "Taras Pohorliuk"
     },
 {
-        "nameUA": "Подупейко Анастасія Анатоліївна",
-        "nameEN": "Anastasiia Podupeiko"
+        "nameUA": "Польськой Тимофій Володимирович",
+        "nameEN": "Tymofii Polskoi"
     },
 {
         "nameUA": "Поляков Олег Олександрович",
@@ -600,40 +556,28 @@
         "nameEN": "Andrii Popov"
     },
 {
+        "nameUA": "Прокопенко Альона  Олександрівна",
+        "nameEN": "Alona Prokopenko"
+    },
+{
+        "nameUA": "Прокопчук Вікторія Вікторівна",
+        "nameEN": "Viktoriia Prokopchuk"
+    },
+{
         "nameUA": "Рашевська Анна Анатоліївна",
         "nameEN": "Anna Rashevska"
-    },
-{
-        "nameUA": "Рашкевич Юрій Михайлович ",
-        "nameEN": "Yurii Rashkevych"
-    },
-{
-        "nameUA": "Родион Константинович",
-        "nameEN": "Konstantynovych Rodyon"
-    },
-{
-        "nameUA": "Романюк Оксана Володимирівна",
-        "nameEN": "Oksana Romaniuk"
     },
 {
         "nameUA": "Романюк Олександр Нікіфорович",
         "nameEN": "Oleksandr Romaniuk"
     },
 {
-        "nameUA": "Рубенко Станіслав Миколайович ",
-        "nameEN": "Stanislav Rubenko"
-    },
-{
         "nameUA": "Руденко Юлія Олександрівна",
         "nameEN": "Yuliia Rudenko"
     },
 {
-        "nameUA": "Ряба Людмила Станіславівна",
+        "nameUA": "Ряба Людмила",
         "nameEN": "Liudmyla Riaba"
-    },
-{
-        "nameUA": "Рябініна Ольга Михайлівна",
-        "nameEN": "Olha Riabinina"
     },
 {
         "nameUA": "Савісько Руслан Іванович",
@@ -644,14 +588,6 @@
         "nameEN": "Mykola Sadovyi"
     },
 {
-        "nameUA": "Самсонова Оксана Юріївна",
-        "nameEN": "Oksana Samsonova"
-    },
-{
-        "nameUA": "Семенів Віталій Васильович ",
-        "nameEN": "Vitalii Semeniv"
-    },
-{
         "nameUA": "Семенів Марія Рудольфівна",
         "nameEN": "Mariia Semeniv"
     },
@@ -660,60 +596,52 @@
         "nameEN": "Olena Semenikhina"
     },
 {
-        "nameUA": "Сіліщенко Оксана Петрівна",
-        "nameEN": "Oksana Silishchenko"
-    },
-{
         "nameUA": "Смецька Віталіна Валентинівна",
         "nameEN": "Vitalina Smetska"
     },
 {
-        "nameUA": "Снігур Тетяна Сергіївна",
-        "nameEN": "Tetiana Snihur"
+        "nameUA": "Соменко Дмитро Вікторович",
+        "nameEN": "Dmytro Somenko"
     },
 {
-        "nameUA": "Солодухова Лілія Вікторівна",
-        "nameEN": "Liliia Solodukhova"
+        "nameUA": "Спірінцев В'ячеслав Васильович",
+        "nameEN": "Viacheslav Spirintsev"
     },
 {
-        "nameUA": "Солодченко Мирослава Сергіївна",
-        "nameEN": "Myroslava Solodchenko"
-    },
-{
-        "nameUA": "Старик Маргарита Олександрівна",
-        "nameEN": "Marharyta Staryk"
+        "nameUA": "Станіславенко Олександр Григорович ",
+        "nameEN": "Oleksandr Stanislavenko"
     },
 {
         "nameUA": "Стасів Надія Юріївна",
         "nameEN": "Nadiia Stasiv"
     },
 {
-        "nameUA": "Стєбєльська Віра Андріївна ",
-        "nameEN": "Vira Stiebielska"
-    },
-{
-        "nameUA": "Страутман Лінда Леонідівна",
-        "nameEN": "Linda Strautman"
-    },
-{
-        "nameUA": "Стретович Марина Віталіївна",
-        "nameEN": "Maryna Stretovych"
-    },
-{
         "nameUA": "Стрик Павло Миколайович",
         "nameEN": "Pavlo Stryk"
     },
 {
-        "nameUA": "Сухоставець Ольга Миколаївна",
-        "nameEN": "Olha Sukhostavets"
+        "nameUA": "Студнікова Тетяна Віталіївна",
+        "nameEN": "Tetiana Studnikova"
+    },
+{
+        "nameUA": "Супрун Анатолій Анатолійович ",
+        "nameEN": "Anatolii Suprun"
+    },
+{
+        "nameUA": "Супрун Олександр Олександрович",
+        "nameEN": "Oleksandr Suprun"
     },
 {
         "nameUA": "Табакова Ірина Станіславівна",
         "nameEN": "Iryna Tabakova"
     },
 {
-        "nameUA": "Табанець Ірина Валеріївна",
+        "nameUA": "Табанець Ірина Валеріївна ",
         "nameEN": "Iryna Tabanets"
+    },
+{
+        "nameUA": "Тананайко Олена Григорівна",
+        "nameEN": "Olena Tananaiko"
     },
 {
         "nameUA": "Тарасенко Лілія Олександрівна",
@@ -724,8 +652,12 @@
         "nameEN": "Mykola Tarasiuk"
     },
 {
-        "nameUA": "Татаренков іван Ілліч",
-        "nameEN": "ivan Tatarenkov"
+        "nameUA": "Татренков Іван Ілліч",
+        "nameEN": "Ivan Tatrenkov"
+    },
+{
+        "nameUA": "Тищенко Василь Анатолійович",
+        "nameEN": "Vasyl Tyshchenko"
     },
 {
         "nameUA": "Тірон Ольга Олександрівна",
@@ -736,28 +668,32 @@
         "nameEN": "Liubov Titova"
     },
 {
+        "nameUA": "Ткач Назар Васильович",
+        "nameEN": "Nazar Tkach"
+    },
+{
         "nameUA": "Ткач Оксана Георгіївна",
         "nameEN": "Oksana Tkach"
     },
 {
-        "nameUA": "Ткаченко Ірина ",
-        "nameEN": "Iryna Tkachenko"
+        "nameUA": "Ткачак Галина Володимирівна",
+        "nameEN": "Halyna Tkachak"
     },
 {
         "nameUA": "Ткаченко Ірина Анатоліївна",
         "nameEN": "Iryna Tkachenko"
     },
 {
-        "nameUA": "Ткаченко Олександр Миколайович",
-        "nameEN": "Oleksandr Tkachenko"
-    },
-{
         "nameUA": "Ткачук Галина Володимирівна",
         "nameEN": "Halyna Tkachuk"
     },
 {
-        "nameUA": "Томашкевич Ольга Петрівна",
-        "nameEN": "Olha Tomashkevych"
+        "nameUA": "Ткачук Наталія Василівна",
+        "nameEN": "Nataliia Tkachuk"
+    },
+{
+        "nameUA": "Тороп Євгеній Едуардович",
+        "nameEN": "Yevhenii Torop"
     },
 {
         "nameUA": "Торяник Людмила Олександрівна",
@@ -768,14 +704,6 @@
         "nameEN": "Olena Tryfonova"
     },
 {
-        "nameUA": "Троненко Наталя Геннадієвна",
-        "nameEN": "Natalia Tronenko"
-    },
-{
-        "nameUA": "Турку Сергій Дінович",
-        "nameEN": "Serhii Turku"
-    },
-{
         "nameUA": "Турчак Наталя Вікторівна",
         "nameEN": "Natalia Turchak"
     },
@@ -784,52 +712,40 @@
         "nameEN": "Olha Udovychenko"
     },
 {
-        "nameUA": "Усов Валентин Валентинович",
-        "nameEN": "Valentyn Usov"
-    },
-{
-        "nameUA": "Федоришина Марина Станіславівна ",
-        "nameEN": "Maryna Fedoryshyna"
-    },
-{
         "nameUA": "Федорова Віра Олександрівна",
         "nameEN": "Vira Fedorova"
+    },
+{
+        "nameUA": "Хворостіна Юрій Вячеславович",
+        "nameEN": "Yurii Khvorostina"
     },
 {
         "nameUA": "Хміль Наталія Анатоліївна",
         "nameEN": "Nataliia Khmil"
     },
 {
-        "nameUA": "Ховдій Вікторія Олексіївна",
-        "nameEN": "Viktoriia Khovdii"
+        "nameUA": "Чичикалова Ірина Едуардіана ",
+        "nameEN": "Iryna Chychykalova"
     },
 {
-        "nameUA": "Хомич Оксана Вікторівна",
-        "nameEN": "Oksana Khomych"
+        "nameUA": "Чичикалова Ірина Едуардівна",
+        "nameEN": "Iryna Chychykalova"
     },
 {
-        "nameUA": "Цимбалиста Марина Іванівна",
-        "nameEN": "Maryna Tsymbalysta"
+        "nameUA": "Чичикалова Ірина Едуардівна ",
+        "nameEN": "Iryna Chychykalova"
     },
 {
-        "nameUA": "Чеботарьова Ірина Борисівна",
-        "nameEN": "Iryna Chebotarova"
+        "nameUA": "Чугаєва Ганна Володимирівна",
+        "nameEN": "Hanna Chuhaieva"
     },
 {
-        "nameUA": "Чемерис Ганна Юріївна",
-        "nameEN": "Hanna Chemerys"
+        "nameUA": "Чудіна Анна Віталіївна ",
+        "nameEN": "Anna Chudina"
     },
 {
-        "nameUA": "Четаєва Людмила Петрівна",
-        "nameEN": "Liudmyla Chetaieva"
-    },
-{
-        "nameUA": "Чорнобривець Віра Володимирівна",
-        "nameEN": "Vira Chornobryvets"
-    },
-{
-        "nameUA": "Чорнобут Ольга Сергіївна",
-        "nameEN": "Olha Chornobut"
+        "nameUA": "Чуйко Святослав Віталійович",
+        "nameEN": "Sviatoslav Chuiko"
     },
 {
         "nameUA": "Шабелян Ірина Миколаївна",
@@ -838,6 +754,10 @@
 {
         "nameUA": "Шамоня Володимир Григорович",
         "nameEN": "Volodymyr Shamonia"
+    },
+{
+        "nameUA": "Шаповалова Людмила Олегівна",
+        "nameEN": "Liudmyla Shapovalova"
     },
 {
         "nameUA": "Шапоріна Ольга Олександрівна",
@@ -856,7 +776,7 @@
         "nameEN": "Iryna Shakhova"
     },
 {
-        "nameUA": "Шевцов Іван Миколайович",
+        "nameUA": "Шевцов Іван Миколайович ",
         "nameEN": "Ivan Shevtsov"
     },
 {
@@ -864,67 +784,51 @@
         "nameEN": "Liudmyla Shevchenko"
     },
 {
-        "nameUA": "Шевченко Олена Олексіївна ",
-        "nameEN": "Olena Shevchenko"
+        "nameUA": "Шевчук Тетяна Павлівна",
+        "nameEN": "Tetiana Shevchuk"
     },
 {
-        "nameUA": "Шевчук Марія Йосипівна",
-        "nameEN": "Mariia Shevchuk"
-    },
-{
-        "nameUA": "Шедіна Світлана Віталіївна",
-        "nameEN": "Svitlana Shedina"
-    },
-{
-        "nameUA": "Шиліна Галина Анатоліївна",
-        "nameEN": "Halyna Shylina"
-    },
-{
-        "nameUA": "Шиманюк Антон Петрович ",
+        "nameUA": "Шиманюк Антон Петрович",
         "nameEN": "Anton Shymaniuk"
+    },
+{
+        "nameUA": "Ширін Артем Леонідович",
+        "nameEN": "Artem Shyrin"
+    },
+{
+        "nameUA": "Шишкарьова Тетяна Валентинівна",
+        "nameEN": "Tetiana Shyshkarova"
     },
 {
         "nameUA": "Шлянчак Світлана Олександрівна",
         "nameEN": "Svitlana Shlianchak"
     },
 {
-        "nameUA": "Шопен Ростислав Олегович",
-        "nameEN": "Rostyslav Shopen"
+        "nameUA": "Шроль Тетяна Степанівна",
+        "nameEN": "Tetiana Shrol"
     },
 {
-        "nameUA": "Штайнер Тетяна Віталіївна",
-        "nameEN": "Tetiana Shtainer"
+        "nameUA": "Шуляк А.С.",
+        "nameEN": "A.S. Shuliak"
     },
 {
-        "nameUA": "Юров Іван Леонідович",
-        "nameEN": "Ivan Yurov"
+        "nameUA": "Щербак Ірина Володимирівна",
+        "nameEN": "Iryna Shcherbak"
+    },
+{
+        "nameUA": "Щербина Людмила Петрівна",
+        "nameEN": "Liudmyla Shcherbyna"
     },
 {
         "nameUA": "Юрченко Артем Олександрович",
         "nameEN": "Artem Yurchenko"
     },
 {
-        "nameUA": "Юрченко Катерина Володимирівна",
-        "nameEN": "Kateryna Yurchenko"
-    },
-{
-        "nameUA": "Якимчук Ірина Олександрівна",
-        "nameEN": "Iryna Yakymchuk"
-    },
-{
         "nameUA": "Яремко Світлана Анатоліївна",
         "nameEN": "Svitlana Yaremko"
     },
-    {
-        "nameUA": "Борщенко Олена Миколаївна",
-        "nameEN": "Olena Borshchenko"
-    },
-    {
-        "nameUA": "Міхайлуца Олена",
-        "nameEN": "Olena Mikhailutsa"
-    },
 {
-        "nameUA": "Шаповал Олена Олексіївна",
-        "nameEN": "Olena Shapoval"
+        "nameUA": "Розмаріца Тетяна Євгенівна",
+        "nameEN": "Tetiana Rozmaritsa"
     }
 ]
