@@ -1720,7 +1720,7 @@
         "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Павленко Карина Денисівна",
+        "nameUA": "Павленко Карина",
         "nameEN": "Pavlenko Karyna",
         "placeUA": 3,
         "placeEN": "3rd",
@@ -1728,7 +1728,7 @@
         "nominationEN": "Computer animation"
     },
 {
-        "nameUA": "Павлюк Юлія Анатоліївна",
+        "nameUA": "Павлюк Юлія",
         "nameEN": "Pavliuk Yuliia",
         "placeUA": 3,
         "placeEN": "3rd",
@@ -2384,8 +2384,8 @@
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Корсак Выкторія Валентинівна ",
-        "nameEN": "Korsak Vыktoriia",
+        "nameUA": "Корсак Вікторія Валентинівна ",
+        "nameEN": "Korsak Viktoriia",
         "placeUA": 2,
         "placeEN": "2nd",
         "nominationUA": "Вебдизайн",
@@ -2870,6 +2870,14 @@
         "placeEN": "3rd",
         "nominationUA": "Вебдизайн",
         "nominationEN": "Web design"
+    },
+{
+        "nameUA": "Перепелка Кіра Ігорівна",
+        "nameEN": "Perepelka Kira",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна анімація",
+        "nominationEN": "Computer animation"
     },
 {
         "nameUA": "Хаблова Катерина Дмитрівна",
