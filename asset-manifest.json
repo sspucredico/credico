@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/credico/static/css/main.a5782fca.css",
-    "main.js": "/credico/static/js/main.29400b42.js",
+    "main.js": "/credico/static/js/main.57be9930.js",
     "static/media/diploma_UA.jpg": "/credico/static/media/diploma_UA.8bb287c5cb7877738664.jpg",
     "static/media/diploma_EN.jpg": "/credico/static/media/diploma_EN.24da849ab2a7a1d01793.jpg",
     "static/media/certpart_UA.jpg": "/credico/static/media/certpart_UA.ee6965d84b3c9f5d9370.jpg",
@@ -14,10 +14,10 @@
     "static/media/slick.woff": "/credico/static/media/slick.295183786cd8a1389865.woff",
     "index.html": "/credico/index.html",
     "main.a5782fca.css.map": "/credico/static/css/main.a5782fca.css.map",
-    "main.29400b42.js.map": "/credico/static/js/main.29400b42.js.map"
+    "main.57be9930.js.map": "/credico/static/js/main.57be9930.js.map"
   },
   "entrypoints": [
     "static/css/main.a5782fca.css",
-    "static/js/main.29400b42.js"
+    "static/js/main.57be9930.js"
   ]
 }
