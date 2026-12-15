@@ -312,6 +312,14 @@
         "nominationEN": "Computer graphics: Photo collage"
     },
 {
+        "nameUA": "Матюха Марія",
+        "nameEN": "Matiukha Mariia",
+        "placeUA": 3,
+        "placeEN": "3rd",
+        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
+        "nominationEN": "Computer graphics: Photo collage"
+    },
+{
         "nameUA": "Мачоган Лев Станіславович",
         "nameEN": "Machohan Lev",
         "placeUA": 2,
@@ -418,14 +426,6 @@
 {
         "nameUA": "Макаренко Аріна Андріївна",
         "nameEN": "Makarenko Arina",
-        "placeUA": 3,
-        "placeEN": "3rd",
-        "nominationUA": "Комп'ютерна графіка: Фотоколаж",
-        "nominationEN": "Computer graphics: Photo collage"
-    },
-{
-        "nameUA": "Матюха Марія Олександрівна",
-        "nameEN": "Matiukha Mariia",
         "placeUA": 3,
         "placeEN": "3rd",
         "nominationUA": "Комп'ютерна графіка: Фотоколаж",
@@ -2816,7 +2816,7 @@
         "nominationEN": "Web design"
     },
 {
-        "nameUA": "Калiнiн Тимофiй Миколайович",
+        "nameUA": "Калiнiн Тимофiй",
         "nameEN": "Kalinin Tymofii",
         "placeUA": 3,
         "placeEN": "3rd",
